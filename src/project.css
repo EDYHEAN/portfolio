@@ -656,7 +656,7 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
 /* Au téléphone : une piste qu'on balaie, aimantée à chaque slide, la suivante qui dépasse pour inviter le geste. Le balayage
    est natif : le navigateur choisit seul entre horizontal et vertical, le scroll de la page n'est jamais retenu. */
 @media (max-width: 860px) {
-  .blk-slides .sl-pin { padding-bottom: 0; }
+  .blk-slides .sl-pin { padding-top: 0; padding-bottom: 0; } /* pas épinglé au téléphone : le titre à la même distance que celui des autres blocs (64 px, il en avait 182) */
   .blk-slides .sl-track {
     flex-direction: row; width: auto; gap: 12px; padding-bottom: 4px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter);
     overscroll-behavior-x: contain; scrollbar-width: none;

@@ -268,7 +268,10 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
   .live-card-ph { position: relative; display: block; aspect-ratio: 9 / 19.5; border-radius: 28px; padding: 7px; background: #111; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3); transition: transform 0.25s var(--ease-out); }
   .live-card-ph img { display: block; width: 100%; height: 100%; border-radius: 22px; object-fit: cover; background: var(--s-line); }
   .live-card:active .live-card-ph { transform: scale(0.97); }
-  .live-go { position: absolute; left: 50%; bottom: 22px; translate: -50% 0; display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px 0 16px; border-radius: 999px; background: #fff; color: #111; font-weight: 700; font-size: 14px; white-space: nowrap; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.3); }
+  /* Le bouton sous la maquette, pas dessus (Johan, 07/12 : sur l'écran, il se perdait dans la capture). */
+  .live-card-side { display: flex; flex-direction: column; gap: 14px; }
+  .live-go { display: flex; justify-content: center; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 999px; background: var(--s-fg); color: var(--s-bg); font-weight: 700; font-size: 15px; white-space: nowrap; transition: transform 0.25s var(--ease-out); }
+  .live-card:active .live-go { transform: scale(0.97); }
   .live-go i { width: 0; height: 0; border-style: solid; border-width: 7px 0 7px 11px; border-color: transparent transparent transparent currentColor; }
   .live-gallery { display: block; margin-top: 40px; }
   .blk-live .live.is-sets { padding: 0; overflow: visible; background: none; border: 0; box-shadow: none; }
@@ -288,8 +291,8 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
   .live-card { flex-direction: row; align-items: center; width: min(62vw, 400px); gap: 16px; }
   .live-card-ph { flex: none; height: 76svh; aspect-ratio: 9 / 19.5; border-radius: 20px; padding: 5px; }
   .live-card-ph img { border-radius: 15px; }
-  .live-go { left: calc(100% + 16px); bottom: 0; translate: 0 0; box-shadow: none; background: var(--s-fg); color: var(--s-bg); }
-  .live-card-t { padding: 0 0 60px; }
+  .live-card-side { flex: 1; min-width: 0; }
+  .live-go { align-self: flex-start; }
 }
 .shw-item .browser-view img, .shw-video { display: block; width: 100%; height: auto; }
 .shw-item .pix { image-rendering: pixelated; } /* pixel art agrandi : des pixels nets, pas de flou */

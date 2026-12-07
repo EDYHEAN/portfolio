@@ -244,14 +244,6 @@ for (const f of FICHES) {
     toWebp(await page.screenshot(), A('lilo/film', `${String(k + 1).padStart(2, '0')}.webp`), { w: 1600, q: 80 });
   }
   await page.close();
-  page = await open('lilo/live/index.html', { w: 432, h: 540, scale: 2, touch: true });
-  const Hm = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
-  for (const [k, r] of [0, 0.12, 0.34, 0.5, 0.72, 1].entries()) {
-    await page.evaluate((y) => scrollTo(0, y), Math.round(Hm * r));
-    await page.waitForTimeout(2600);
-    toWebp(await page.screenshot(), A('lilo/stills', `lilo-${k + 1}.webp`), { w: 864 });
-  }
-  await page.close();
   // Les écrans mobiles (390 × 845), cinq (Johan, 07/12) : le ciel, l'éclaté, la bouclette, le pouf, le salon.
   fs.rmSync(A('lilo/mobile'), { recursive: true, force: true });
   page = await open('lilo/live/index.html', { w: 390, h: 845, scale: 2, touch: true });

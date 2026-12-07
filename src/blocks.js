@@ -198,8 +198,11 @@ export const BLOCKS = {
               <div class="live-rail">${it.stills.map((src) => img(src, { alt: tx(it.label) })).join('')}</div>
             </section>` : `
             <a class="live-card" href="${asset(it.src)}" target="_blank" rel="noopener" data-sound>
-              <span class="live-card-ph">${it.poster ? img(it.poster, { alt: '' }) : ''}<span class="live-go"><i aria-hidden="true"></i>${tx({ fr: 'Lancer le prototype', en: 'Launch the prototype' })}</span></span>
-              <span class="live-card-t"><b>${tx(it.label)}</b>${it.sum ? `<span>${tx(it.sum)}</span>` : ''}</span>
+              <span class="live-card-ph">${it.poster ? img(it.poster, { alt: '' }) : ''}</span>
+              <span class="live-card-side">
+                <span class="live-card-t"><b>${tx(it.label)}</b>${it.sum ? `<span>${tx(it.sum)}</span>` : ''}</span>
+                <span class="live-go"><i aria-hidden="true"></i>${tx({ fr: 'Lancer le prototype', en: 'Launch the prototype' })}</span>
+              </span>
             </a>`)).join('')}
           </div>
         </div>${gallery}`;

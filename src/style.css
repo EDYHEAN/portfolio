@@ -282,9 +282,13 @@ html.came .curtain { visibility: visible; }
 /* Téléphone : le lien sur deux lignes (comme le nom à côté), une seule touche de langue (l'autre langue). */
 @media (max-width: 480px) {
   .hdr { padding-block: 4px; }
-  .hdr-nav .hdr-about { white-space: normal; max-width: 7.7em; text-align: right; line-height: 1.15; font-size: 11px; }
-  .hdr-sound { font-size: 11px; gap: 6px; }
+  /* Pages projet (Johan, 07/12 : en 11 px, serré contre « Son », c'était bancal) : le lien sur deux lignes comme le nom à
+     gauche (même interligne), en 12 px comme le son et la langue, et le même écart visible entre les trois. */
+  .hdr-nav .hdr-about { white-space: normal; max-width: 8.4em; text-align: right; line-height: 1.12; font-size: 12px; }
+  .hdr-nav { margin-right: 14px; }
+  .hdr-sound { font-size: 12px; gap: 6px; min-width: 0; }
   .hdr-end { gap: 2px; }
+  .hdr-end .hdr-lang { margin-right: -12px; } /* « EN » centré dans sa cible de 44 px : son encre reste sur la gouttière */
   body[data-page='home'] .hdr-end { gap: 12px; } /* pas de logo sur la home : il y a la place de respirer */
   .hdr-lang span, .hdr-lang button[aria-pressed='true'] { display: none; }
   .hdr-lang button[aria-pressed='false'] { opacity: 1; font-size: 12px; }

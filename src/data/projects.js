@@ -561,7 +561,7 @@ export const PROJECTS = [
         title: T('La landing codée', 'The coded landing page'),
         items: [
           {
-            src: 'lilo/live/index.html', poster: 'lilo/posters/lilo.webp', stills: [1, 2, 3, 4, 5, 6].map((k) => `lilo/stills/lilo-${k}.webp`),
+            src: 'lilo/live/index.html', poster: 'lilo/posters/lilo.webp',
             url: T('Maisons du Monde · Lilo', 'Maisons du Monde · Lilo'), label: T('Lilo', 'Lilo'),
             hint: T('Scrolle dans le cadre pour faire avancer le film.', 'Scroll inside the frame to play the film.'),
           },
@@ -582,7 +582,7 @@ export const PROJECTS = [
         ],
       },
       {
-        type: 'showcase', row: true, desk: true, // au téléphone, le bloc live montre déjà ces écrans
+        type: 'showcase', row: true,
         title: T('Au téléphone', 'On the phone'),
         items: [
           { img: 'lilo/mobile/1.webp', size: 'phone', t: T('Le canapé nuage', 'The cloud sofa'), d: T('Le film se recadre en portrait, le canapé reste au centre.', 'The film reframes to portrait, the sofa stays centred.') },

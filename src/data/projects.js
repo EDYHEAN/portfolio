@@ -399,13 +399,13 @@ export const PROJECTS = [
     ],
   },
   {
-    // La fiche produit de demain (07/12) : deux propositions Rhinov codées, réunies en un projet (Johan) : la chaise Copenhague
+    // Fiches Produits (07/12, d'abord « La fiche produit de demain ») : deux propositions Rhinov codées, réunies en un projet (Johan) : la chaise Copenhague
     // de Fabrique de Styles et le fauteuil XL Muzi d'Atmosphera. Sources : sources/raw/vibecoded/Fiche-* ; copies et captures
     // par scripts/make-protos-rhinov.mjs. Les avis des fiches sont des avis d'exemple (le prototype le dit).
     id: 'fiche-produit',
     // Sur la carte, ma hyène (Johan, 07/12) ; dans l'intro, les logos des deux marques (logo.brands), puis plus rien.
     card: 'fiche-produit/card.webp', // les deux matières en gros plan, la hyène sur la couture (scripts/make-cards.mjs)
-    name: 'La fiche produit de demain',
+    name: 'Fiches Produits',
     year: '2026',
     theme: 'light',
     colors: { bg: '#EFEAE4', fg: '#1A1A1A', accent: '#55492B', line: 'rgba(26,26,26,.12)', tile: '#F9F6EF' },

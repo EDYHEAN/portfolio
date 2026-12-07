@@ -133,7 +133,7 @@ const CARDS = {
       <div class="photo"></div><div class="shade"></div><div class="glow"></div><img class="card" src="${card}">
       ${GRAIN}`;
   },
-  // La fiche produit de demain : les deux matières en gros plan (photos des fiches), le tissu ivoire de Copenhague en haut,
+  // Fiches Produits : les deux matières en gros plan (photos des fiches), le tissu ivoire de Copenhague en haut,
   // les côtes kaki du Muzi en bas, partagées par une diagonale ; ni logo ni hyène par-dessus (Johan, 07/12).
   'fiche-produit'() {
     const dir = path.join(ROOT, 'sources/cards/fiche-produit');

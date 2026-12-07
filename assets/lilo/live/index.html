@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+<head><!-- live:pause --><script>(()=>{if(window===top)return;
+try{const d=devicePixelRatio;Object.defineProperty(window,'devicePixelRatio',{get:()=>{try{const k=frameElement.getBoundingClientRect().width/innerWidth;return Math.max(1,Math.min(d,k*d))}catch(e){return 1}}})}catch(e){}
+const r=requestAnimationFrame.bind(window),c=cancelAnimationFrame.bind(window),q=new Map();let p=false,n=0;
+window.requestAnimationFrame=f=>{if(!p)return r(f);const id=-(++n);q.set(id,f);return id};
+window.cancelAnimationFrame=id=>id<0?q.delete(id):c(id);
+window.__pause=v=>{if(p===v)return;p=v;if(!v){const fs=[...q.values()];q.clear();fs.forEach(f=>r(f))}
+document.querySelectorAll('video').forEach(m=>{if(v){m.__was=!m.paused;m.pause()}else if(m.__was)m.play().catch(()=>{})})};})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lilo · Le canapé nuage · Maisons du Monde</title>
+<meta name="description" content="Découvrez le canapé Lilo de Maisons du Monde : capitons, matière, dimensions, pouf, et le Lilo chez vous.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..500,0..100&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=54">
+<script type="importmap">
+{ "imports": { "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.mjs" } }
+</script>
+</head>
+<body>
+
+<!-- chargement -->
+<div id="loader">
+  <div class="ld-word">Lilo</div>
+  <div class="ld-bar"><i id="ldBar"></i></div>
+</div>
+
+<!-- ciel du début : le canapé nuage flotte avant de se poser -->
+<div id="sky" aria-hidden="true"><div id="cloudsBack"></div><div id="birds"></div></div>
+
+<!-- mots géants derrière le canapé -->
+<div id="back" aria-hidden="true">
+  <div class="giant g-lilo t" data-g="0,0.62">Lilo</div>
+  <div class="giant g-moelleux t" data-g="1.05,1.9">moelleux</div>
+  <div class="giant g-mat t" data-g="3.22,3.97">bouclette</div>
+  <div class="giant g-240 t" data-g="4.08,4.92">240</div>
+  <div class="giant g-pouf t" data-g="5.08,5.92">pouf</div>
+</div>
+
+<!-- les images pré-rendues -->
+<canvas id="seq" aria-hidden="true"></canvas>
+<div id="cloudsFront" aria-hidden="true"></div>
+<canvas id="over" aria-hidden="true"></canvas>
+<div id="grain" aria-hidden="true"></div>
+
+<!-- étiquettes (vue éclatée, cotes) -->
+<div id="labels" aria-hidden="true"></div>
+
+<!-- en-tête -->
+<header id="top">
+  <a class="mdm" href="https://www.maisonsdumonde.com/FR/fr" target="_blank" rel="noopener" aria-label="Maisons du Monde"><span id="mdmLogo"></span></a>
+  <nav id="dots" aria-label="Chapitres"></nav>
+  <a class="pill pill-ghost" id="topCta" target="_blank" rel="noopener" href="#">Acheter <span id="topPrice">1 199 €</span></a>
+</header>
+
+<!-- textes au premier plan -->
+<main id="front">
+  <!-- 0 · héro -->
+  <section class="t ch-hero" data-g="0,0.55">
+    <h1>Le canapé nuage.</h1>
+    <p class="meta">3/4 places · 240 cm · dès 1 199 €</p>
+  </section>
+  <div class="t scroll-cue" data-g="0,0.25"><span>Faites défiler</span><i></i></div>
+
+  <!-- 1 · enfoncement -->
+  <section class="t ch-nuage" data-g="1.08,1.88">
+    <h2>On s'y enfonce.<br>Il reprend sa forme.</h2>
+    <p>Mousse 32 kg/m³, fibres de polyester et ressorts Nosag. Coussin après coussin, il revient toujours.</p>
+  </section>
+
+  <!-- 2 · dessous -->
+  <section class="t ch-dessous" data-g="2.1,2.9">
+    <h2>Tout le confort<br>est dessous.</h2>
+    <p>Une structure en pin, une suspension à ressorts, une assise à 45 cm du sol.</p>
+  </section>
+  <ol class="t m-only m-bas leg" data-g="2.1,2.9" id="mLeg">
+    <li data-n="mousse"><b>1</b>Mousse 32 kg/m³ et fibres</li>
+    <li data-n="ressorts"><b>2</b>Ressorts Nosag en acier</li>
+    <li data-n="structure"><b>3</b>Structure en pin et contreplaqué</li>
+    <li data-n="pieds"><b>4</b>Pieds en hévéa peint</li>
+  </ol>
+
+  <!-- 3 · matière -->
+  <section class="t ch-mat" data-g="3.2,3.97">
+    <h2>Une bouclette qui<br>accroche la lumière.</h2>
+    <p>Des petites boucles toutes douces, 50 % de polyester recyclé. Les huit coloris sont à découvrir plus bas.</p>
+  </section>
+
+  <!-- 4 · dimensions -->
+  <section class="t ch-dims" data-g="4.1,4.9">
+    <h2>De quoi s'allonger.<br>Ou s'asseoir à quatre.</h2>
+    <p>240 cm de long, 102 cm de profondeur, 76 cm de haut. Assise à 45 cm.</p>
+  </section>
+  <div class="t m-only m-bas dimrow" data-g="4.1,4.9">
+    <div><b>102</b><span>cm de profondeur</span></div>
+    <div><b>76</b><span>cm de haut</span></div>
+    <div><b>45</b><span>cm d'assise</span></div>
+  </div>
+
+  <!-- 5 · pouf -->
+  <section class="t ch-pouf" data-g="5.08,5.9">
+    <h2>Et voici le pouf.</h2>
+    <p>Seul, il sert de repose-pieds ou d'assise d'appoint. Collé au canapé, il en fait une méridienne.</p>
+    <p class="price-line"><span>Pouf Lilo · 100 × 77 cm</span><b>399 €</b></p>
+  </section>
+
+  <!-- 6 · le tour -->
+  <section class="t ch-final" data-g="6.1,6.9">
+    <h2>Faites-en<br>le tour.</h2>
+    <div class="tour-hint m-only" id="tourHint"><i></i>Glissez pour tourner</div>
+    <div class="cfg">
+      <p class="cfg-line m-only">Canapé 1 199 € <span>+</span> pouf 399 €</p>
+      <div class="cfg-row"><span class="cfg-k">Canapé</span><span class="cfg-v">Lilo 3/4 places · 1 199 €</span></div>
+      <div class="cfg-row"><span class="cfg-k">Pouf</span><span class="cfg-v">Pouf Lilo · 399 €</span></div>
+      <p class="cfg-tip">Faites glisser pour tourner autour.</p>
+      <div class="cfg-total">
+        <div><span class="stars">★★★★★</span> <span id="finRating">4,6/5 · 17 avis</span></div>
+        <div class="total"><span>Total</span><b>1 598 €</b></div>
+      </div>
+      <div class="cfg-cta">
+        <a class="pill" id="ctaSofa" target="_blank" rel="noopener" href="#">Voir le canapé</a>
+        <a class="pill pill-ghost" id="ctaPouf" target="_blank" rel="noopener" href="#">Voir le pouf</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · chez vous : la pièce se construit autour du Lilo -->
+  <section class="t ch-int" data-g="7.12,99">
+    <h2>Et chez vous ?</h2>
+    <div class="int-colos"><div class="swatches" id="swInt"></div></div>
+    <p class="price-line"><span id="intColor">Bouclette · Écru</span><b id="intPrice">1 199 €</b></p>
+    <p class="int-note" id="intNote"></p>
+    <a class="pill" id="ctaInt" target="_blank" rel="noopener" href="#">Voir sur maisonsdumonde.com</a>
+  </section>
+</main>
+
+<!-- longueur de scroll : un bloc par chapitre -->
+<div id="track">
+  <div class="sec" data-vh="190" data-vhm="150"></div>
+  <div class="sec" data-vh="330" data-vhm="230"></div>
+  <div class="sec" data-vh="280" data-vhm="250"></div>
+  <div class="sec" data-vh="320" data-vhm="200"></div>
+  <div class="sec" data-vh="230" data-vhm="190"></div>
+  <div class="sec" data-vh="300" data-vhm="220"></div>
+  <div class="sec" data-vh="260" data-vhm="200"></div>
+  <div class="sec" data-vh="380" data-vhm="300"></div>
+</div>
+
+<!-- crédit retiré à la demande de Johan (gênait le CTA de fin) : Expérience imaginée par Rhinov Studio pour Maisons du Monde · prix relevés le 25/11/2026 -->
+
+<script type="module" src="lilo.js?v=52"></script>
+</body>
+</html>

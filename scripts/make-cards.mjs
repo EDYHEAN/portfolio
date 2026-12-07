@@ -133,6 +133,30 @@ const CARDS = {
       <div class="photo"></div><div class="shade"></div><div class="glow"></div><img class="card" src="${card}">
       ${GRAIN}`;
   },
+  // La fiche produit de demain : les deux matières en gros plan (photos des fiches), le tissu ivoire de Copenhague en haut,
+  // les côtes kaki du Muzi en bas, partagées par une diagonale ; ni logo ni hyène par-dessus (Johan, 07/12).
+  'fiche-produit'() {
+    const dir = path.join(ROOT, 'sources/cards/fiche-produit');
+    return `<style>${BASE}
+      body{background:#EFEAE4}
+      .half{position:absolute;inset:0}
+      .half{background-repeat:no-repeat}
+      .top{background-image:url(${dataUri(path.join(dir, 'copenhague.webp'))});background-size:auto 62%;background-position:30% 0%;clip-path:polygon(0 0,100% 0,100% 44%,0 58%)}
+      .bot{background-image:url(${dataUri(path.join(dir, 'muzi.webp'))});background-size:auto 60%;background-position:50% 100%;clip-path:polygon(0 58%,100% 44%,100% 100%,0 100%)}
+      svg.seam{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 14px rgba(0,0,0,.3))}
+      </style>
+      <div class="half top"></div><div class="half bot"></div>
+      <svg class="seam" viewBox="0 0 ${W} ${H}"><path d="M-10 871.5L910 658.5" stroke="#EFEAE4" stroke-width="7"/></svg>
+      ${GRAIN}`;
+  },
+  // Lilo : le héro du prototype au format de la carte (le canapé dans les nuages, le nom en grand derrière), capturé sans
+  // textes par scripts/make-protos-rhinov.mjs (sources/cards/lilo).
+  lilo() {
+    return `<style>${BASE}
+      body{background:url(${dataUri(path.join(ROOT, 'sources/cards/lilo/ciel.webp'))}) 50% 50% / cover}
+      </style>
+      ${GRAIN}`;
+  },
 };
 
 // node scripts/make-cards.mjs apply:{slug} : les cartes d'une candidature (config src/data/applications/{slug}.js).

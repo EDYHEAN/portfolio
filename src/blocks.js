@@ -44,12 +44,18 @@ function tameFrame(frame) {
     st.textContent = 'html,body{scrollbar-width:none}::-webkit-scrollbar{display:none}';
     w.document.head.append(st);
     const canScroll = (n, dy) => (dy > 0 ? n.scrollTop + n.clientHeight < n.scrollHeight - 1 : n.scrollTop > 0);
+    // Un document verrouillé (overflow:hidden sur html, ou sur body qui le passe à la fenêtre) ne défile plus à la molette,
+    // même s'il est plus haut que le cadre : la fiche actuelle de Fabrique de Styles, posée par-dessus la nouvelle.
+    const docLocked = () => {
+      const o = (n) => w.getComputedStyle(n).overflowY, h = o(w.document.documentElement);
+      return h === 'hidden' || (h === 'visible' && o(w.document.body) === 'hidden');
+    };
     w.addEventListener('wheel', (e) => {
       if (e.defaultPrevented || e.ctrlKey || !e.deltaY) return;
       for (let n = e.target; n && n.nodeType === 1 && n !== w.document.documentElement; n = n.parentElement) {
         if (/(auto|scroll)/.test(w.getComputedStyle(n).overflowY) && n.scrollHeight > n.clientHeight + 1 && canScroll(n, e.deltaY)) return;
       }
-      if (canScroll(w.document.scrollingElement, e.deltaY)) return;
+      if (!docLocked() && canScroll(w.document.scrollingElement, e.deltaY)) return;
       const dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
       if (heroStep(dy)) return;
       if (lenis) lenis.scrollTo(lenis.targetScroll + dy); else scrollBy(0, dy);
@@ -58,7 +64,7 @@ function tameFrame(frame) {
 }
 
 // L'indice sous un prototype live : celui de l'onglet (on ne scrolle pas un jeu, on le clique), sinon celui du bloc.
-const liveHint = (it, b) => tx(it.hint || b.hint || { fr: 'Scrolle dans le cadre : c’est le vrai prototype.', en: 'Scroll inside the frame: it’s the real prototype.' });
+const liveHint = (it, b) => tx(it.hint || b.hint || { fr: 'Scrolle dans le cadre pour parcourir le prototype.', en: 'Scroll inside the frame to explore the prototype.' });
 
 // Au téléphone et à la tablette : rien d'interactif dans les cadres. Pas de prototype dans la page (ils font planter l'onglet) :
 // des captures en action (item.stills, MDM Labo), ou une carte qui l'ouvre dans un nouvel onglet (Rhinov Studio ; Johan, 09/11),
@@ -283,9 +289,11 @@ export const BLOCKS = {
             </figcaption>
           </figure>`;
       const isPhone = (f) => f?.size === 'phone';
-      const html = b.items.map((f, i) => `${isPhone(f) && !isPhone(b.items[i - 1]) ? '<div class="shw-rail">' : ''}${item(f, i)}${isPhone(f) && !isPhone(b.items[i + 1]) ? '</div>' : ''}`).join('');
+      // b.row : les téléphones en une rangée serrée au bureau, toute la largeur, comme une planche (fiche produit, Lilo ; Johan, 07/12)
+      const rowN = b.items.filter(isPhone).length;
+      const html = b.items.map((f, i) => `${isPhone(f) && !isPhone(b.items[i - 1]) ? `<div class="shw-rail${b.row ? ' is-row' : ''}"${b.row ? ` style="--count:${rowN}"` : ''}>` : ''}${item(f, i)}${isPhone(f) && !isPhone(b.items[i + 1]) ? '</div>' : ''}`).join('');
       return `${head(b.title || 'b.features', n)}
-        <div class="shw">${html}
+        <div class="shw${b.desk ? ' is-desk' : ''}">${html}
         </div>`;
     },
     motion(el) {
@@ -563,13 +571,23 @@ export const BLOCKS = {
       return `${head(blockTitle(b) || 'b.features', n)}
         <div class="bento ft-bento${b.tall ? ' is-tall' : ''}">${b.items.map((f) => `
           <article class="b-tile ft ft-${f.size || 's'}">
-            <div class="ft-img"${f.model && !(b.flatOnTouch && matchMedia(STILL).matches) ? ` data-model="${asset(f.model)}"${b.soft ? ' data-soft' : ''}` : ''}>${img(f.img, { alt: '', style: `object-fit:${f.fit || 'cover'};object-position:${f.pos || 'top'}${f.pad ? `;padding:${f.pad};box-sizing:border-box` : ''}` })}</div>
+            <div class="ft-img"${f.ar ? ` style="--ar:${f.ar}"` : ''}${f.model && !(b.flatOnTouch && matchMedia(STILL).matches) ? ` data-model="${asset(f.model)}"${b.soft ? ' data-soft' : ''}` : ''}>${f.swatches
+              // item.swatches : un nuancier, chaque produit entier (contain) avec sa pastille, son nom et sa matière (Lilo)
+              ? `<div class="ft-sw">${f.swatches.map((s) => `
+                <figure class="ft-sw-it">${img(s.img, { alt: `${f.alt || ''} ${tx(s.name)}`.trim() })}
+                  <figcaption><i style="background:${s.hex}"></i><b>${tx(s.name)}</b><span class="mono">${tx(s.mat)}</span></figcaption>
+                </figure>`).join('')}</div>`
+              : f.video
+              // item.video : une vidéo muette en boucle à la place de l'image (qui sert d'affiche), en pause hors écran (Lilo)
+              ? `<video class="ft-video" src="${asset(f.videoPhone && matchMedia(STILL).matches ? f.videoPhone : f.video)}" poster="${asset(f.img)}" muted loop playsinline preload="none" style="object-fit:${f.fit || 'cover'};object-position:${f.pos || 'top'}"></video>`
+              : img(f.img, { alt: '', style: `object-fit:${f.fit || 'cover'};object-position:${f.pos || 'top'}${f.pad ? `;padding:${f.pad};box-sizing:border-box` : ''}` })}</div>
             <div class="ft-txt"><h3>${tx(f.t)}</h3><p>${tx(f.d)}</p></div>
           </article>`).join('')}
         </div>`;
     },
     motion(el) {
       spawn($$('.ft', el), $('.bento', el));
+      $$('.ft-video', el).forEach((v) => new IntersectionObserver(([e]) => (e.isIntersecting ? v.play().catch(() => {}) : v.pause())).observe(v));
       // Les tuiles à modèle 3D (item.model) : three.js n'est chargé qu'à l'approche du bloc ; l'affiche reste sinon.
       const models = $$('.ft-img[data-model]', el);
       if (!models.length || REDUCE) return;

@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="fr">
+<head><!-- live:pause --><script>(()=>{if(window===top)return;
+try{const d=devicePixelRatio;Object.defineProperty(window,'devicePixelRatio',{get:()=>{try{const k=frameElement.getBoundingClientRect().width/innerWidth;return Math.max(1,Math.min(d,k*d))}catch(e){return 1}}})}catch(e){}
+const r=requestAnimationFrame.bind(window),c=cancelAnimationFrame.bind(window),q=new Map();let p=false,n=0;
+window.requestAnimationFrame=f=>{if(!p)return r(f);const id=-(++n);q.set(id,f);return id};
+window.cancelAnimationFrame=id=>id<0?q.delete(id):c(id);
+window.__pause=v=>{if(p===v)return;p=v;if(!v){const fs=[...q.values()];q.clear();fs.forEach(f=>r(f))}
+document.querySelectorAll('video').forEach(m=>{if(v){m.__was=!m.paused;m.pause()}else if(m.__was)m.play().catch(()=>{})})};})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chaise Copenhague · Fabrique de Styles · la fiche produit de demain</title>
+<meta name="description" content="Proposition Rhinov : la fiche produit de demain pour Fabrique de Styles, chaise Copenhague.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23364048'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='16' font-weight='700' fill='%23fff' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Barlow:wght@400;500;600;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@1,9..144,400,0..100,0..1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css?v=20261124f">
+<style>#avant,#baSwitch{display:none!important}</style></head>
+<body class="shown">
+
+<!-- ============ AVANT : la fiche actuelle ============ -->
+<section id="avant" class="avant" aria-label="Fiche produit actuelle de Fabrique de Styles">
+  <div class="avant-scroll" id="avantScroll">
+    <div class="avant-page" id="avantPage"></div>
+  </div>
+  <div class="avant-tag"><span class="dot"></span>Fiche actuelle · fabriquedestyles.com</div>
+  <button class="transform-cta" id="transformBtn" type="button">
+    <span class="tc-halo" aria-hidden="true"></span>
+    <span class="tc-ring" aria-hidden="true"></span>
+    <span class="tc-glass" aria-hidden="true"></span>
+    <svg class="tc-spark" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="tcGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2A57E"/><stop offset=".5" stop-color="#C77DD8"/><stop offset="1" stop-color="#5E9BF0"/></linearGradient></defs><path d="M10 2.5c.5 3.9 2.6 6 6.5 6.5-3.9.5-6 2.6-6.5 6.5-.5-3.9-2.6-6-6.5-6.5 3.9-.5 6-2.6 6.5-6.5z"/><path d="M18 13.5c.3 2.1 1.4 3.2 3.5 3.5-2.1.3-3.2 1.4-3.5 3.5-.3-2.1-1.4-3.2-3.5-3.5 2.1-.3 3.2-1.4 3.5-3.5z"/></svg>
+    <span class="tc-txt">Transformer cette fiche</span>
+    <span class="tc-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </button>
+</section>
+
+<!-- Bascule avant / après (présentation) -->
+<div class="ba-switch" id="baSwitch" role="group" aria-label="Comparer avant et après">
+  <button type="button" data-view="avant">Avant</button>
+  <button type="button" data-view="apres" class="on">Après</button>
+</div>
+
+<!-- ============ APRÈS : la refonte ============ -->
+<div id="refonte" class="refonte" aria-hidden="true">
+
+<div class="hellobar"><a><span aria-hidden="true">💗</span> <u>Programme de Fidélité : 10€ offerts sur votre 1ère commande*</u></a></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <button class="ico-btn m-only" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <button class="ico-btn m-only" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    <a class="logo" href="#refonte" aria-label="Fabrique de Styles">Fabrique de Styles</a>
+    <label class="search d-only"><input type="search" placeholder="Une chaise, une table, une idée cadeau…"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></label>
+    <nav class="hdr-ico">
+      <button class="ico-btn d-only" aria-label="Magasins"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></button>
+      <button class="ico-btn" id="hdrFav" aria-label="Favoris"><svg viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></button>
+      <button class="ico-btn d-only" aria-label="Compte"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></button>
+      <button class="ico-btn cart-btn" id="cartBtn" aria-label="Panier"><svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count" id="cartCount">0</span><span class="d-only cart-lbl">Panier</span></button>
+    </nav>
+  </div>
+  <nav class="nav d-only">
+    <a>Nos produits</a><a>Noël</a><a>Idées cadeaux</a><a class="hot">Prix doux</a><a>Nouveautés</a><a>Carte cadeau</a><a>Nos marques</a><a>Inspirations</a><span class="nav-pro">Espace pro</span>
+  </nav>
+</header>
+
+<main class="pdp" id="pdp">
+
+<!-- ============ HERO ============ -->
+<section class="hero sec" id="hero">
+  <div class="gallery" id="gallery">
+    <!-- desktop : mosaïque ; mobile : carrousel -->
+    <div class="g-track" id="gTrack">
+      <figure class="g-tile g-half g-studio" data-light="0">
+        <img class="g-img" id="studio34" src="img/studio/706995-34.webp" alt="Chaise Copenhague de trois quarts, en studio" fetchpriority="high">
+        <span class="badge" id="stockBadge">Plus que 4 en stock</span>
+      </figure>
+      <figure class="g-tile g-half g-studio" data-light="1">
+        <img class="g-img" id="studioProfil" src="img/studio/706995-profil.webp" alt="Chaise Copenhague de profil, en studio">
+      </figure>
+      <figure class="g-tile g-wide" data-light="2"><img class="g-img g-ambiance" src="img/gens/ambiance.webp" alt="Deux chaises Copenhague ivoire autour d'une table en chêne" loading="lazy"></figure>
+      <figure class="g-tile g-half" data-light="3"><img class="g-img" src="img/gens/a-vivre.webp" alt="Une personne assise sur la chaise Copenhague" loading="lazy"></figure>
+      <figure class="g-tile g-half" data-light="4"><img class="g-img" src="img/gens/repas.webp" alt="Quatre chaises Copenhague autour d'une table ronde dressée" loading="lazy"></figure>
+      <figure class="g-tile g-wide" data-light="5"><img class="g-img" src="img/gens/macro.webp" alt="Gros plan sur le tissu tissé et le dossier" loading="lazy"></figure>
+      <figure class="g-tile g-try m-only">
+        <img class="g-img" src="img/gens/avant.webp" alt="" loading="lazy">
+        <div class="g-try-in"><span class="kick">Essai iA</span><b>Et chez vous&nbsp;?</b><button class="btn btn-light" data-open-try>Voir dans ma pièce</button></div>
+      </figure>
+    </div>
+    <div class="g-ui m-only"><span class="g-count" id="gCount">1/7</span><div class="g-seg" id="gSeg"></div></div>
+  </div>
+
+  <aside class="panel" id="panel">
+    <div class="panel-in">
+      <p class="crumb d-only">Meubles <i>/</i> Assises <i>/</i> Chaises</p>
+      <a class="rating m-only" href="#avis"><span class="stars" style="--v:4.7"></span><u>4,7 · 38 avis</u></a>
+      <h1 class="p-title" data-rv>Chaise Copenhague</h1>
+      <p class="p-sub" id="pSub" data-rv>Tissu ivoire, pieds en métal effet chêne clair</p>
+      <div class="price" data-rv><b>139,90&nbsp;€</b><span>l'unité</span></div>
+      <p class="p-small" id="payLine" data-rv>ou 4 × 34,98 € sans frais avec PayPal</p>
+      <p class="p-small eco" data-rv>dont 1,01&nbsp;€ d'éco-part</p>
+      <hr class="d-only">
+      <div class="opt" data-rv>
+        <p class="opt-l">Tissu <b id="tissuLbl">Ivoire</b></p>
+        <div class="swatches" id="tissus" role="radiogroup" aria-label="Tissu"></div>
+      </div>
+      <div class="opt" data-rv>
+        <p class="opt-l">Pieds <b id="piedLbl">Effet chêne clair</b></p>
+        <div class="swatches" id="pieds" role="radiogroup" aria-label="Pieds"></div>
+      </div>
+      <div class="buy" data-rv>
+        <div class="qty" id="qty"><button type="button" data-q="-1" aria-label="Moins">–</button><output id="qtyVal">1</output><button type="button" data-q="1" aria-label="Plus">+</button></div>
+        <button class="btn btn-cta" id="ctaMain" type="button"><span class="cta-l">Ajouter au panier</span><span class="cta-ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Ajouté</span></button>
+        <button class="fav d-only" id="favBtn" type="button" aria-label="Ajouter aux favoris"><svg viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></button>
+      </div>
+      <button class="howmany m-only" type="button" data-ask="Combien de chaises autour d'une table de 160 cm ?"><u>Combien m'en faut-il&nbsp;?</u> Comptez 60 cm par personne</button>
+      <p class="stock d-only" data-rv><i></i>En stock, plus que 4 en livraison à domicile</p>
+      <ul class="services" data-rv>
+        <li><svg viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.6a1 1 0 0 0-.2-.6l-3.5-4.4A1 1 0 0 0 17.5 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><div><b>Livraison à domicile</b><span>En stock</span></div></li>
+        <li><svg viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9h18M5 9v11h14V9M10 20v-5h4v5"/></svg><div><b>Retrait gratuit en magasin</b><span>Dispo dans 8 magasins · <u data-toast="Démo : la liste des 8 magasins avec leur stock s'ouvrirait ici.">Voir le stock par magasin</u></span></div></li>
+        <li><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg><div><b>14 jours pour changer d'avis</b></div></li>
+      </ul>
+      <button class="ia-row" type="button" data-open-chat data-rv>
+        <svg viewBox="0 0 24 24" class="terra"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+        <span><b>Discuter avec notre iA déco</b><small>Dimensions, entretien, avec quoi l'associer&nbsp;: posez-lui vos questions.</small></span>
+        <svg viewBox="0 0 24 24" class="chev"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+      <div class="accs d-only" data-rv>
+        <a class="acc-link" href="#details">Dimensions et matières <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></a>
+        <div class="acc"><button class="acc-h" type="button">Description <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Une chaise à l'allure moderne et au confort cosy. Son dossier ovale enveloppe le dos, son tissu tissé apporte de la douceur et ses pieds en métal imitent le chêne clair. Elle trouve sa place dans un intérieur contemporain, scandinave ou japandi.</p></div></div></div>
+        <div class="acc"><button class="acc-h" type="button">Livraison et retours <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Livraison à domicile ou retrait gratuit dans nos magasins. Vous avez 14 jours à compter de la réception pour changer d'avis.</p></div></div></div>
+      </div>
+      <div class="desc m-only">
+        <b>Description</b>
+        <p class="clamp" id="descTxt">Une chaise à l'allure moderne et au confort cosy. Son dossier ovale enveloppe le dos, son tissu tissé apporte de la douceur et ses pieds en métal imitent le chêne clair. Elle trouve sa place dans un intérieur contemporain, scandinave ou japandi.</p>
+        <button type="button" class="more" id="descMore">Lire la suite</button>
+      </div>
+      <p class="ref d-only">Réf. 706995 · PG HOME</p>
+    </div>
+  </aside>
+</section>
+
+<!-- ============ POURQUOI ON L'AIME ============ -->
+<section class="sec why" id="why">
+  <div class="sec-head">
+    <h2 class="h2" data-rv><span class="d-only">Pourquoi on l'aime</span><span class="m-only">Pourquoi on l'<em>aime</em></span></h2>
+    <p class="intro d-only" data-rv>Une chaise qu'on garde longtemps à table, et qu'on regarde avec plaisir quand on débarrasse.</p>
+  </div>
+  <div class="why-row rail-m">
+    <article class="why-card" data-rv style="--d:0">
+      <div class="why-img"><img src="img/gens/a-vivre.webp" alt="" loading="lazy" style="object-position:28% 50%"></div>
+      <span class="num">01</span><h3>Un dossier qui enveloppe</h3>
+      <p>Ovale, arrondi, il suit la forme du dos. On ne se tient pas droit comme un i, on est bien installé.</p>
+    </article>
+    <article class="why-card off" data-rv style="--d:1">
+      <div class="why-img"><img src="img/gens/macro.webp" alt="" loading="lazy" style="object-position:45% 50%"></div>
+      <span class="num">02</span><h3>Un tissu qu'on a envie de toucher</h3>
+      <p>Une trame tissée bien visible, façon lin, dans un ivoire chaud. Ça s'accorde tout seul avec le bois clair.</p>
+    </article>
+    <article class="why-card" data-rv style="--d:2">
+      <div class="why-img"><img src="img/gens/studio.webp" alt="" loading="lazy" style="object-position:50% 92%;transform-origin:50% 90%" class="zoomed"></div>
+      <span class="num">03</span><h3>L'allure du bois, la force du métal</h3>
+      <p>Une structure en métal finition effet chêne clair&nbsp;: le look du bois, et seulement 11 kg à tirer de sous la table.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ DANS LE DÉTAIL ============ -->
+<section class="sec details" id="details">
+  <div class="viewer" id="viewer" data-rv>
+    <div class="v-tabs" role="tablist">
+      <button type="button" role="tab" class="on" data-vtab="3d">3D</button>
+      <button type="button" role="tab" data-vtab="cotes">Cotes</button>
+    </div>
+    <div class="v-stage" id="vStage" tabindex="0" aria-label="Visionneuse 3D : glissez pour faire pivoter la chaise">
+      <img id="vFrame" src="img/360/f001.webp" alt="Chaise Copenhague en rotation" draggable="false">
+      <svg class="v-orbit" viewBox="0 0 880 660" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><ellipse cx="445" cy="600" rx="250" ry="44"/></svg>
+      <svg class="v-cotes" viewBox="0 0 880 660" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <image href="img/gens/studio.webp" width="880" height="660" preserveAspectRatio="xMidYMid slice"/>
+        <g class="dash"><path d="M393.5 626.8L435.7 649.7M613.0 608.8L655.2 631.7M510.0 548.2L549.8 545.0M616.0 604.2L655.8 601.0M276.0 566.6L221.2 571.0M310.4 112.8L221.2 120.0M604.0 321.4L697.7 313.8M655.8 601.0L697.7 597.6"/></g>
+        <g class="cote"><path d="M428.7 645.9L648.2 627.9M422.5 642.5L434.9 649.2M642.0 624.5L654.4 631.2"/></g>
+        <g class="cote"><path d="M541.9 545.6L647.9 601.6M534.9 546.2L548.8 545.1M640.9 602.2L654.8 601.1"/></g>
+        <g class="cote"><path d="M229.2 570.4L229.2 119.3M222.2 571.0L236.2 569.8M222.2 119.9L236.2 118.8"/></g>
+        <g class="cote"><path d="M689.7 598.3L689.7 314.5M682.8 598.8L696.7 597.7M682.8 315.0L696.7 313.9"/></g>
+        <g class="lbl"><rect x="511.5" y="624.9" width="54" height="24" rx="12"/><text x="538.5" y="641.4">49 cm</text></g>
+        <g class="lbl"><rect x="567.9" y="561.6" width="54" height="24" rx="12"/><text x="594.9" y="578.1">55 cm</text></g>
+        <g class="lbl"><rect x="202.2" y="332.9" width="54" height="24" rx="12"/><text x="229.2" y="349.4">80 cm</text></g>
+        <g class="lbl lbl-wide"><rect x="643.7" y="444.4" width="92" height="24" rx="12"/><text x="689.7" y="460.9">Assise 55 cm</text></g>
+      </svg>
+      <div class="v-hint"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg><span class="d-only">Glissez pour faire pivoter</span><span class="m-only">Touchez puis glissez</span></div>
+      <div class="v-recap">L 49 × P 55 × H 80 cm · 11 kg</div>
+    </div>
+  </div>
+  <div class="specs">
+    <h2 class="h2" data-rv>Dans le détail</h2>
+    <p class="intro d-only" data-rv>Toutes les mesures et infos pratiques avant de commander.</p>
+    <div class="spec-g" data-rv>
+      <p class="kick">Dimensions</p>
+      <dl><div><dt>Largeur</dt><dd>49 cm</dd></div><div><dt>Profondeur</dt><dd>55 cm</dd></div><div><dt>Hauteur</dt><dd>80 cm</dd></div><div class="d-only"><dt>Hauteur d'assise</dt><dd><span class="tbc">À confirmer</span></dd></div><div><dt>Poids</dt><dd>11 kg</dd></div></dl>
+    </div>
+    <div class="spec-g acc-m" data-rv>
+      <p class="kick">Matières</p>
+      <dl><div><dt>Assise et dossier</dt><dd>Tissu ivoire</dd></div><div><dt>Structure</dt><dd>Métal finition chêne clair</dd></div></dl>
+    </div>
+    <div class="spec-g acc-m d-only" data-rv>
+      <p class="kick">Installation et entretien</p>
+      <dl><div><dt>Montage</dt><dd><span class="tbc">À confirmer</span></dd></div><div><dt>Notice de montage</dt><dd><u data-toast="Démo : la notice PDF fournie par FDS se téléchargerait ici.">Télécharger (PDF)</u></dd></div><div><dt>Entretien</dt><dd><span class="tbc">À confirmer</span></dd></div></dl>
+    </div>
+    <div class="tip d-only" data-rv>
+      <svg viewBox="0 0 24 24" class="terra"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0zM14.5 12.5l2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2"/></svg>
+      <div><b>Comptez 60 cm par personne</b><span>Une table de 120 cm accueille 2 chaises de chaque côté.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VOUS AIMEREZ AUSSI ============ -->
+<section class="sec related" id="related">
+  <div class="sec-head">
+    <div><h2 class="h2" data-rv>Vous aimerez <em>aussi</em></h2><p class="intro d-only" data-rv>Pour aller avec Copenhague, autour de la table</p></div>
+    <div class="rail-nav d-only"><button type="button" data-rail="-1" aria-label="Précédent" disabled><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" data-rail="1" aria-label="Suivant"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div>
+  </div>
+  <div class="rail" id="relRail"></div>
+  <div class="rail-prog"><i id="relProg"></i></div>
+</section>
+
+<!-- ============ ESSAI iA ============ -->
+<section class="sec tryon" id="tryon">
+  <div class="ba" id="baMain" data-rv>
+    <img class="ba-after" src="img/gens/apres.webp" alt="La même pièce avec quatre chaises Copenhague" loading="lazy" draggable="false">
+    <div class="ba-before"><img src="img/gens/avant.webp" alt="La pièce du client avant, avec des chaises dépareillées" loading="lazy" draggable="false"></div>
+    <span class="ba-tag l">Avant</span><span class="ba-tag r">Après</span>
+    <div class="ba-line"><button class="ba-knob" type="button" role="slider" aria-label="Comparer avant et après" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 24 24"><path d="m10 17-5-5 5-5M14 7l5 5-5 5"/></svg></button></div>
+  </div>
+  <div class="try-txt">
+    <h2 class="h2 stack" data-rv><span>Voyez-la</span><em>chez vous</em></h2>
+    <p class="intro" data-rv>Prenez votre salle à manger en photo. Notre iA y installe Copenhague, dans le coloris et au nombre que vous voulez. Vous voyez le rendu avant de commander.</p>
+    <ol class="steps" data-rv><li><i>1</i><span class="d-only">Prenez votre pièce en photo</span><span class="m-only">Votre photo</span></li><li><i>2</i><span class="d-only">Choisissez votre coloris</span><span class="m-only">Votre coloris</span></li><li><i>3</i><span class="d-only">Voyez le résultat chez vous</span><span class="m-only">Le rendu</span></li></ol>
+    <button class="btn btn-cta btn-try" type="button" data-open-try data-rv><svg viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg>Essayer chez moi</button>
+  </div>
+</section>
+
+<!-- ============ AVIS ============ -->
+<section class="sec reviews" id="avis">
+  <div class="sec-head"><h2 class="h2" data-rv>Ils l'ont adoptée</h2><a class="link d-only" href="#avis" data-toast="Démo : les 38 avis s'afficheraient ici, filtrables par coloris.">Voir les 38 avis</a></div>
+  <div class="rev-body">
+    <div class="rev-sum" data-rv>
+      <div class="rev-note"><b class="countup" data-to="4.7">0,0</b><div><span class="stars big" style="--v:4.7"></span><small>38 avis vérifiés après achat</small></div></div>
+      <ul class="rev-bars">
+        <li><span>5 ★</span><i style="--w:78%"></i><em>78 %</em></li><li><span>4 ★</span><i style="--w:15%"></i><em>15 %</em></li><li><span>3 ★</span><i style="--w:4%"></i><em>4 %</em></li><li><span>2 ★</span><i style="--w:2%"></i><em>2 %</em></li><li><span>1 ★</span><i style="--w:1%"></i><em>1 %</em></li>
+      </ul>
+      <div class="ia-sum"><p class="ia-sum-h"><svg viewBox="0 0 24 24" class="terra"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Ce que les clients en retiennent</p><p class="ia-sum-t" id="iaSum">Le confort du dossier revient dans presque tous les avis, comme la douceur du tissu. Le montage est jugé rapide. Quelques clients trouvent l'ivoire un peu plus chaud qu'en photo.</p><small>Résumé généré par l'iA à partir des avis</small></div>
+      <button class="btn btn-ghost d-only" type="button" data-toast="Démo : le formulaire d'avis s'ouvrirait ici.">Donner mon avis</button>
+    </div>
+    <div class="rev-list rail-m">
+      <article class="rev" data-rv style="--d:0"><span class="stars" style="--v:5"></span><h3>Enfin des chaises où on reste à table</h3><p>On en a pris 4 pour notre table ronde. Le dossier est vraiment confortable, du coup les dîners s'éternisent. Le tissu fait très qualitatif.</p><img src="img/gens/repas.webp" alt="Photo client" loading="lazy"><footer><b>Camille, Nantes</b><span class="ok">Achat vérifié</span><small>Ivoire · pieds chêne clair · octobre 2026</small></footer></article>
+      <article class="rev" data-rv style="--d:1"><span class="stars" style="--v:5"></span><h3>Montées en 10 minutes</h3><p>Bien emballées, quatre vis par chaise et c'est réglé. Elles sont légères, pratique pour passer l'aspirateur sous la table.</p><footer><b>Thomas, Lille</b><span class="ok">Achat vérifié</span><small>Terracotta · pieds noyer foncé · septembre 2026</small></footer></article>
+      <article class="rev" data-rv style="--d:2"><span class="stars" style="--v:4"></span><h3>Un ivoire plus chaud qu'en photo</h3><p>Très jolie chaise, bien finie. L'ivoire tire un peu sur le beige, et finalement ça va très bien avec notre parquet.</p><footer><b>Sophie, Bordeaux</b><span class="ok">Achat vérifié</span><small>Ivoire · pieds chêne clair · novembre 2026</small></footer></article>
+    </div>
+    <div class="rev-actions m-only"><button class="btn btn-ghost" type="button" data-toast="Démo : les 38 avis s'afficheraient ici.">Voir les 38 avis</button><button class="link" type="button" data-toast="Démo : le formulaire d'avis s'ouvrirait ici.">Donner mon avis</button></div>
+  </div>
+  <p class="demo-note">Avis d'exemple pour la démonstration</p>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec faq" id="faq">
+  <div class="faq-l">
+    <h2 class="h2" data-rv>Questions fréquentes</h2>
+    <div class="ia-card" data-rv>
+      <p class="ia-card-h"><svg viewBox="0 0 24 24" class="terra"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>Une autre question&nbsp;?</p>
+      <p>Notre iA déco connaît cette chaise par cœur. Demandez-lui ce que vous voulez, elle vous répond tout de suite.</p>
+      <button class="btn btn-ghost" type="button" data-open-chat>Discuter avec notre iA</button>
+    </div>
+  </div>
+  <div class="faq-list" data-rv>
+    <div class="acc open d-only"><button class="acc-h" type="button">Combien de chaises autour de ma table&nbsp;? <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Comptez 60 cm par personne. Une table de 120 cm accueille 4 chaises, une table de 160 cm en accueille 6.</p></div></div></div>
+    <div class="acc"><button class="acc-h" type="button">La chaise est-elle livrée montée&nbsp;? <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Réponse à compléter avec Fabrique de Styles.</p></div></div></div>
+    <div class="acc"><button class="acc-h" type="button">Comment entretenir le tissu&nbsp;? <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Réponse à compléter avec Fabrique de Styles.</p></div></div></div>
+    <div class="acc m-only"><button class="acc-h" type="button">Ça passe sous ma table&nbsp;? <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Elle mesure 80 cm de haut, 49 cm de large et 55 cm de profondeur. Comptez 60 cm par personne autour de la table.</p></div></div></div>
+    <div class="acc"><button class="acc-h" type="button">Puis-je la voir en magasin avant d'acheter&nbsp;? <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Oui, elle est disponible dans 8 magasins Fabrique de Styles, et le retrait en magasin est gratuit.</p></div></div></div>
+    <div class="acc m-only"><button class="acc-h" type="button">Livraison et retours <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Livraison à domicile ou retrait gratuit dans nos magasins.</p></div></div></div>
+    <div class="acc"><button class="acc-h" type="button">Et si elle ne me plaît pas&nbsp;? <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><div class="acc-b"><div><p>Vous avez 14 jours à compter de la réception pour changer d'avis.</p></div></div></div>
+  </div>
+</section>
+
+<!-- ============ RÉASSURANCE ============ -->
+<section class="sec reassure" id="reassure">
+  <ul data-rv>
+    <li><svg viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9h18M5 9v11h14V9M10 20v-5h4v5"/></svg><div><b>Retrait gratuit en magasin</b><span>Plus de 30 magasins en France</span></div></li>
+    <li><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg><div><b>14 jours pour changer d'avis</b><span>À compter de la réception</span></div></li>
+    <li><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><div><b>Paiement 100&nbsp;% sécurisé</b><span>Et en 4 fois avec PayPal</span></div></li>
+    <li class="d-only"><svg viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/></svg><div><b>Une équipe à votre écoute</b><span>Sur l'e-shop et en magasin</span></div></li>
+    <li class="m-only"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg><div><b>Meilleure enseigne</b><span>qualité de service · Capital</span></div></li>
+  </ul>
+</section>
+
+<!-- ============ SEO ============ -->
+<section class="sec seo" id="seo">
+  <p class="crumb m-only">Meubles <i>/</i> Assises <i>/</i> Chaises</p>
+  <p class="seo-t d-only">Vous cherchez autre chose&nbsp;?</p>
+  <div class="chips"><a>Chaises</a><a>Chaises de bar</a><a>Tables de salle à manger</a><a>Bancs</a><a>Fauteuils</a><a>Buffets et vitrines</a><a>Suspensions</a><a>Tapis</a><a>Arts de la table</a></div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="sec ftr" id="ftr">
+  <div class="ftr-top">
+    <div class="ftr-brand">
+      <span class="logo">Fabrique de Styles</span>
+      <p>Bienvenue au club&nbsp;: 10&nbsp;€ offerts sur votre première commande avec le programme fidélité.</p>
+      <form class="nl" onsubmit="return false"><input type="email" placeholder="Votre e-mail" aria-label="Votre e-mail"><button class="btn btn-cta" type="button" data-toast="Démo : inscription au programme fidélité.">Je m'inscris</button></form>
+      <p class="award"><svg viewBox="0 0 24 24" class="terra"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>Meilleure enseigne qualité de service · Capital</p>
+    </div>
+    <div class="ftr-cols">
+      <div class="ftr-col"><button type="button" class="ftr-h">Aide &amp; contact<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><ul><li>Contactez-nous</li><li>Les modes de livraison</li><li>Suivre ma commande</li><li>FAQ</li></ul></div>
+      <div class="ftr-col"><button type="button" class="ftr-h">Fabrique de Styles<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><ul><li>Qui sommes-nous&nbsp;?</li><li>Nos magasins</li><li>La carte cadeau</li><li>Espace pro</li></ul></div>
+      <div class="ftr-col"><button type="button" class="ftr-h">Nos univers<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><ul><li>Meubles</li><li>Déco</li><li>Arts de la table</li><li>Luminaires</li><li>Textiles</li></ul></div>
+    </div>
+  </div>
+  <div class="ftr-bot"><p>© 2026 Fabrique de Styles <i>·</i> CGV <i>·</i> Mentions légales <i>·</i> Politique de confidentialité <i>·</i> Reprise et recyclage</p><p class="credit">Concept de fiche produit proposé par Rhinov</p></div>
+</footer>
+
+</main>
+
+<!-- Barre d'achat au scroll -->
+<div class="stickybar" id="stickybar" aria-hidden="true">
+  <div class="sb-in">
+    <img id="sbThumb" src="img/coloris/706995.webp" alt="">
+    <div class="sb-name"><b>Chaise Copenhague</b><span id="sbVar">Tissu ivoire · pieds effet chêne clair</span></div>
+    <p class="sb-stock d-only"><i></i>Plus que 4 en stock</p>
+    <b class="sb-price" id="sbPrice">139,90&nbsp;€</b>
+    <button class="btn btn-cta" id="sbCta" type="button"><span class="cta-l">Ajouter au panier</span><span class="cta-ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Ajouté</span></button>
+  </div>
+</div>
+
+</div><!-- /refonte -->
+
+<!-- Mini-panier -->
+<div class="drawer" id="cartDrawer" aria-hidden="true">
+  <div class="dr-back" data-close></div>
+  <aside class="dr-panel" role="dialog" aria-label="Votre panier">
+    <header class="dr-h"><b>Votre panier</b><button class="ico-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></header>
+    <div class="dr-ok" id="cartOk"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span id="cartOkTxt">Ajouté à votre panier</span></div>
+    <ul class="cart-items" id="cartItems"></ul>
+    <div class="cart-up"><p class="kick">Pour aller avec</p><ul id="cartUp"></ul></div>
+    <footer class="dr-f"><div class="cart-tot"><span>Sous-total</span><b id="cartTotal">0,00 €</b></div><p class="p-small">Retrait gratuit en magasin · ou 4 fois sans frais avec PayPal</p><button class="btn btn-cta" type="button" data-toast="Démo : on arrive ici sur le tunnel de commande FDS.">Commander</button><button class="btn btn-ghost" type="button" data-close>Continuer mes achats</button></footer>
+  </aside>
+</div>
+
+<!-- Chat iA -->
+<div class="drawer chat" id="chatDrawer" aria-hidden="true">
+  <div class="dr-back" data-close></div>
+  <aside class="dr-panel" role="dialog" aria-label="iA déco">
+    <header class="dr-h"><div class="chat-id"><span class="chat-av"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><div><b>iA déco</b><small>Fabrique de Styles · propulsé par Rhinov</small></div></div><button class="ico-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></header>
+    <div class="chat-log" id="chatLog"></div>
+    <div class="chat-sugg" id="chatSugg"></div>
+    <form class="chat-in" id="chatForm"><input id="chatInput" type="text" placeholder="Posez votre question…" autocomplete="off"><button type="submit" aria-label="Envoyer"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+  </aside>
+</div>
+
+<!-- Essai iA -->
+<div class="modal" id="tryModal" aria-hidden="true">
+  <div class="dr-back" data-close></div>
+  <div class="modal-card" role="dialog" aria-label="Essai iA : voyez-la chez vous">
+    <header class="mo-h"><div class="mo-steps" id="moSteps"><i class="on"></i><i></i><i></i></div><button class="ico-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></header>
+    <div class="mo-body">
+      <section class="mo-step on" data-step="1">
+        <p class="kick">Essai iA · étape 1</p><h3 class="h3">Votre pièce</h3>
+        <label class="drop"><input type="file" accept="image/*" capture="environment" id="tryFile"><svg viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg><b>Prendre ou choisir une photo</b><small>Votre salle à manger, telle qu'elle est</small></label>
+        <button class="sample" type="button" id="trySample"><img src="img/gens/avant.webp" alt=""><span><b>Essayer avec une pièce d'exemple</b><small>Pour la démonstration</small></span><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+      </section>
+      <section class="mo-step" data-step="2">
+        <p class="kick">Essai iA · étape 2</p><h3 class="h3">Votre Copenhague</h3>
+        <div class="mo-room"><img src="img/gens/avant.webp" alt=""></div>
+        <p class="opt-l">Coloris <b>Ivoire · pieds chêne clair</b></p>
+        <p class="opt-l">Combien de chaises&nbsp;?</p>
+        <div class="seg-n" id="tryN"><button type="button" data-n="2">2</button><button type="button" data-n="4" class="on">4</button><button type="button" data-n="6">6</button></div>
+        <button class="btn btn-cta" type="button" id="tryGo"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Lancer le rendu</button>
+      </section>
+      <section class="mo-step" data-step="3">
+        <div class="scan"><img src="img/gens/avant.webp" alt=""><div class="scan-grid"></div><div class="scan-bar"></div></div>
+        <p class="scan-t" id="scanT">On mesure la pièce…</p>
+        <div class="scan-prog"><i id="scanProg"></i></div>
+      </section>
+      <section class="mo-step" data-step="4">
+        <p class="kick">Votre rendu</p><h3 class="h3">Copenhague, chez vous</h3>
+        <div class="ba ba-modal" id="baModal">
+          <img class="ba-after" src="img/gens/apres.webp" alt="" draggable="false">
+          <div class="ba-before"><img src="img/gens/avant.webp" alt="" draggable="false"></div>
+          <span class="ba-tag l">Avant</span><span class="ba-tag r">Après</span>
+          <div class="ba-line"><button class="ba-knob" type="button" role="slider" aria-label="Comparer"><svg viewBox="0 0 24 24"><path d="m10 17-5-5 5-5M14 7l5 5-5 5"/></svg></button></div>
+        </div>
+        <button class="btn btn-cta" type="button" id="tryAdd">Ajouter 4 chaises au panier · 559,60&nbsp;€</button>
+        <div class="mo-row"><button class="btn btn-ghost" type="button" data-toast="Lien du rendu copié, prêt à partager.">Partager le rendu</button><button class="btn btn-ghost" type="button" id="tryAgain">Refaire</button></div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<!-- Visionneuse plein écran -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="ico-btn lb-x" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="lb-nav prev" aria-label="Précédente"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav next" aria-label="Suivante"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+  <p class="lb-c" id="lbC"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js?v=20261124f"></script>
+</body>
+</html>

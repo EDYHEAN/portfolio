@@ -29,7 +29,7 @@ export const PROJECTS = [
     fonts: ['Poppins:wght@400;600', 'Bodoni+Moda:ital,wght@1,500'],
     type: T('Product design · B2B', 'Product design · B2B'),
     role: T('Lead UI/UX', 'Lead UI/UX'),
-    tagline: T('Des photos produit sans shooting, des annonces immo qui donnent envie.', 'Product photos without a shoot, property listings people want to click.'),
+    tagline: T("Les landings et l'app de Rhinov Studio, l'offre pro de Rhinov.", "The landing pages and app for Rhinov Studio, Rhinov's pro offer."),
     context: T(
       "Rhinov Studio, c'est l'offre pro de Rhinov : mettre en scène les produits des marques de meubles sans shooting photo, et sublimer les annonces des agents immobiliers par la retouche et le home staging virtuel. J'ai conçu les deux landings, version après version au fil des retours, l'app des agents, et je les ai prototypées en code pour les tester en vrai.",
       "Rhinov Studio is Rhinov's pro offer: staging furniture brands' products without a photo shoot, and lifting real estate listings with retouching and virtual home staging. I designed both landing pages, version after version as feedback came in, the agents' app, and prototyped them in code to test them for real.",
@@ -54,7 +54,7 @@ export const PROJECTS = [
       {
         // Les vrais prototypes codés, à scroller dans le cadre (assets/rhinov-studio/live, copiés des sources de Johan).
         type: 'live',
-        title: T('Les landings, en vrai', 'The landing pages, live'),
+        title: T('Les landings codées', 'The coded landing pages'),
         items: [
           { src: 'rhinov-studio/live/retail/index.html', poster: 'rhinov-studio/posters/retail.webp', gallery: [1, 2, 3, 4, 5].map((k) => `rhinov-studio/stills/retail-${k}.webp`), url: T('Rhinov Studio · retail', 'Rhinov Studio · retail'), label: T('Retail', 'Retail') },
           { src: 'rhinov-studio/live/immo/index.html', poster: 'rhinov-studio/posters/immo.webp', gallery: [1, 2, 3, 4].map((k) => `rhinov-studio/stills/immo-${k}.webp`), url: T('Rhinov Studio · immo', 'Rhinov Studio · real estate'), label: T('Immo', 'Real estate') },
@@ -85,7 +85,7 @@ export const PROJECTS = [
     fonts: ['Poppins:wght@400;500;600;700', 'Bodoni+Moda:ital,wght@0,600;1,700'],
     type: T('Design system · Marque', 'Design system · Brand'),
     role: T('Lead UI/UX', 'Lead UI/UX'),
-    tagline: T('Une variable, trois marques.', 'One variable, three brands.'),
+    tagline: T('Le nouveau logo de Rhinov et le système Figma qui va avec.', "Rhinov's new logo, and the Figma system that goes with it."),
     context: T(
       "Rhinov, Rhinov Studio et MDM Business partagent les mêmes écrans, mais pas la même couleur. J'ai dessiné le nouveau logo et construit dans Figma le système qui les tient ensemble : fondations, composants et sections de page.",
       'Rhinov, Rhinov Studio and MDM Business share the same screens, but not the same colour. I drew the new logo and built the Figma system that holds them together: foundations, components and page sections.',
@@ -102,7 +102,7 @@ export const PROJECTS = [
           { src: 'systeme-rhinov/logos/mark-cacao.svg', bg: '#FFF6EC', fg: '#3B2B1F', w: '24%', t: T('Monogramme', 'Monogram') },
           { src: 'systeme-rhinov/logos/logo-white.svg', photo: 'systeme-rhinov/logos/photo.webp', bg: '#8A6B55', fg: '#FAF9F7', w: '34%', span: 'wd', t: T('Sur photo, avec un voile', 'On a photo, with a veil') },
         ],
-        cobrandTitle: T('Quatre langues, et Maisons du Monde à côté', 'Four languages, with Maisons du Monde alongside'),
+        cobrandTitle: T('Les versions co-brandées', 'Co-branded versions'),
         cobrands: [
           { src: 'systeme-rhinov/logos/co-fr.svg', bg: '#FFFFFF', fg: '#12151B', t: 'FR' },
           { src: 'systeme-rhinov/logos/co-en.svg', bg: '#3B2B1F', fg: '#FAF9F7', t: 'EN' },
@@ -110,7 +110,7 @@ export const PROJECTS = [
           { src: 'systeme-rhinov/logos/co-es.svg', bg: '#46604E', fg: '#FAF9F7', t: 'ES' },
           { src: 'systeme-rhinov/logos/co-biz.svg', bg: '#EFEBE7', fg: '#12151B', t: 'Business' },
         ],
-        colorsNote: T('Le noir pour agir, le cacao pour signer. Chaque marque garde sa couleur.', 'Black to act, cocoa to sign. Each brand keeps its colour.'),
+        colorsNote: T('Le noir pour les boutons, le cacao pour la marque. Chaque marque garde sa couleur.', 'Black for buttons, cocoa for the brand. Each brand keeps its colour.'),
         colors: [
           { c: '#3B2B1F', g: 840, n: T('Cacao', 'Cocoa'), r: 'Rhinov' },
           { c: '#8A6B55', g: 440, n: T('Brun argile', 'Clay brown'), r: 'Rhinov Studio' },
@@ -143,7 +143,7 @@ export const PROJECTS = [
       },
       {
         type: 'showcase',
-        title: T('Une variable, trois marques', 'One variable, three brands'),
+        title: T('Un mode par marque', 'One mode per brand'),
         items: [
           { img: 'systeme-rhinov/modes/rhinov.webp', size: 'third', url: 'Couleurs · Rôles / Rhinov', t: T('Rhinov', 'Rhinov'), d: T('Le cacao pour signer.', 'Cocoa to sign.') },
           { img: 'systeme-rhinov/modes/studio.webp', size: 'third', url: 'Couleurs · Rôles / Studio', t: T('Rhinov Studio', 'Rhinov Studio'), d: T('Le brun argile, sur le même composant.', 'Clay brown, on the same component.') },
@@ -174,7 +174,7 @@ export const PROJECTS = [
       {
         // Fichier Figma « Site Web 2026 », page Optimisations conversion 2026 : Homepage 2026 (Variante B) et la fiche produit mobile.
         type: 'pages',
-        title: T('Assemblé, ça donne', 'Put together'),
+        title: T('La homepage et la fiche produit', 'The homepage and the product page'),
         pages: [{ src: 'systeme-rhinov/pages/homepage.webp', url: 'Homepage 2026', label: T('Homepage 2026', 'Homepage 2026') }],
         mobile: 'systeme-rhinov/pages/m-fiche.webp',
       },
@@ -283,7 +283,7 @@ export const PROJECTS = [
     fonts: ['Poppins:wght@400;600'],
     type: T('Product design · IA', 'Product design · AI'),
     role: T('Lead UI/UX', 'Lead UI/UX'),
-    tagline: T('Une photo de sa pièce, des conseils déco en quelques messages.', 'A photo of your room, decor advice in a few messages.'),
+    tagline: T("L'assistant déco de Rhinov, de la landing au chat.", "Rhinov's decor assistant, from landing page to chat."),
     context: T(
       "L'assistant déco de Rhinov, imaginé avec ses décoratrices et nourri de plus de 45 000 intérieurs décorés. On envoie une photo, il pose quelques questions, puis propose des palettes, des avant / après et des meubles, gratuitement. De la landing au chat, sur mobile et ordinateur, tout est passé par Figma. Le même socle a ensuite donné Mon Salon de Noël, pour Maisons du Monde.",
       "Rhinov's decor assistant, shaped with its decorators and built on more than 45,000 decorated interiors. You send a photo, it asks a few questions, then suggests palettes, before / afters and furniture, for free. From the landing page to the chat on mobile and desktop, everything went through Figma. The same foundation later became My Christmas Living Room, for Maisons du Monde.",
@@ -302,7 +302,7 @@ export const PROJECTS = [
       {
         // La conversation jouée en vrai HTML, d'après les maquettes récentes (bloc `chat`, blocks.js). Les choix sont cliquables.
         type: 'chat',
-        title: T('Une photo, et la conversation commence', 'One photo, and the conversation starts'),
+        title: T('Une conversation type', 'A sample conversation'),
         url: 'ia.rhinov.fr',
         logo: 'ia-deco/logo.svg',
         picto: 'ia-deco/sim/picto.svg',
@@ -377,11 +377,11 @@ export const PROJECTS = [
       },
       {
         type: 'showcase',
-        title: T('Du salon réel au salon de Noël', 'From the real room to the Christmas room'),
+        title: T('Le parcours', 'The flow'),
         items: [
           { img: 'ia-deco/noel/f-photo.webp', size: 'phone', t: T('Ajouter sa photo', 'Add your photo'), d: T('Un seul geste, dans le décor de sa destination.', 'One gesture, set in your destination.') },
-          { img: 'ia-deco/noel/f-mail.webp', size: 'phone', t: T('Laisser son e-mail', 'Leave your email'), d: T('Le prix à payer, juste avant la magie.', 'The only ask, right before the magic.') },
-          { img: 'ia-deco/noel/f-prep.webp', size: 'phone', t: T('Patienter', 'Waiting'), d: T('Une attente qui prépare, version Rhinov.', 'A wait that builds anticipation, Rhinov version.') },
+          { img: 'ia-deco/noel/f-mail.webp', size: 'phone', t: T('Laisser son e-mail', 'Leave your email'), d: T("L'e-mail est demandé juste avant le résultat.", 'The email is asked for right before the result.') },
+          { img: 'ia-deco/noel/f-prep.webp', size: 'phone', t: T('Patienter', 'Waiting'), d: T("L'écran d'attente, le temps que le salon de Noël se prépare.", 'The waiting screen, while the Christmas room is being made.') },
           { img: 'ia-deco/noel/f-result.webp', size: 'phone', t: T('Le résultat', 'The result'), d: T('L’avant / après, les partis pris, puis les pépites à acheter.', 'The before / after, the design choices, then the finds to buy.') },
           { img: 'ia-deco/noel/f-rh.webp', size: 'phone', t: T('La version Rhinov', 'The Rhinov version'), d: T('Les mêmes destinations, sous la marque Rhinov.', 'The same destinations, under the Rhinov brand.') },
           { img: 'ia-deco/noel/f-gros.webp', size: 'phone', t: T('Le gros lot', 'The jackpot'), d: T('Un jeu pour revenir, avec un projet déco à gagner.', 'A game to bring people back, with a decor project to win.') },
@@ -395,6 +395,67 @@ export const PROJECTS = [
           { src: 'ia-deco/noel/r-mars.webp', url: 'Mon Salon de Noël · Mars', label: 'Mars' },
         ],
         mobile: 'ia-deco/noel/r-mobile.webp',
+      },
+    ],
+  },
+  {
+    // La fiche produit de demain (07/12) : deux propositions Rhinov codées, réunies en un projet (Johan) : la chaise Copenhague
+    // de Fabrique de Styles et le fauteuil XL Muzi d'Atmosphera. Sources : sources/raw/vibecoded/Fiche-* ; copies et captures
+    // par scripts/make-protos-rhinov.mjs. Les avis des fiches sont des avis d'exemple (le prototype le dit).
+    id: 'fiche-produit',
+    // Sur la carte, ma hyène (Johan, 07/12) ; dans l'intro, les logos des deux marques (logo.brands), puis plus rien.
+    card: 'fiche-produit/card.webp', // les deux matières en gros plan, la hyène sur la couture (scripts/make-cards.mjs)
+    name: 'La fiche produit de demain',
+    year: '2026',
+    theme: 'light',
+    colors: { bg: '#EFEAE4', fg: '#1A1A1A', accent: '#55492B', line: 'rgba(26,26,26,.12)', tile: '#F9F6EF' },
+    logo: {
+      src: 'brand/hyena.svg', markScale: 0.85,
+      brands: [['fiche-produit/logo-fabrique-de-styles.webp', 'Fabrique de Styles'], ['fiche-produit/logo-atmosphera.svg', 'Atmosphera']],
+    },
+    shot: 'fiche-produit/vues/fabrique-de-styles-details.webp',
+    fonts: ['Poppins:wght@400;600'],
+    type: T('Product design · E-commerce', 'Product design · E-commerce'),
+    role: T('Concept, design & prototype codé', 'Concept, design & coded prototype'),
+    tagline: T('Deux fiches produit, repensées puis codées.', 'Two product pages, redesigned then coded.'),
+    context: T(
+      "Deux propositions de Rhinov à des marques de meubles : la fiche d'un produit phare, repensée puis codée pour la voir en vrai. La chaise Copenhague pour Fabrique de Styles, le fauteuil XL Muzi pour Atmosphera.",
+      'Two Rhinov proposals to furniture brands: the page of a flagship product, rethought then coded to be seen for real. The Copenhague chair for Fabrique de Styles, the XL Muzi armchair for Atmosphera.',
+    ),
+    blocks: [
+      {
+        // Les deux fiches en vrai (assets/fiche-produit/live), un onglet chacune.
+        type: 'live',
+        title: T('Les deux fiches codées', 'The two coded product pages'),
+        items: [
+          {
+            src: 'fiche-produit/live/fabrique-de-styles/index.html', poster: 'fiche-produit/posters/fabrique-de-styles.webp', // pas de stills : au téléphone, la carte ouvre la fiche (légère)
+            url: T('Fabrique de Styles · Chaise Copenhague', 'Fabrique de Styles · Copenhague chair'), label: T('Fabrique de Styles', 'Fabrique de Styles'), sum: T("La chaise Copenhague, avec ses coloris, sa 3D et l'essai chez soi.", 'The Copenhague chair, with its colours, 3D view and try-at-home.'),
+          },
+          {
+            src: 'fiche-produit/live/atmosphera/index.html', poster: 'fiche-produit/posters/atmosphera.webp',
+            url: T('Atmosphera · Fauteuil XL Muzi', 'Atmosphera · XL Muzi armchair'), label: T('Atmosphera', 'Atmosphera'), sum: T('Le fauteuil XL Muzi, livré compressé, et les pièces qui vont avec.', 'The XL Muzi armchair, delivered compressed, and the pieces that go with it.'),          },
+        ],
+      },
+      {
+        type: 'showcase',
+        title: T('Ce qui change', 'What changes'),
+        items: [
+          { img: 'fiche-produit/vues/fabrique-de-styles-details.webp', size: 'half', url: 'Fabrique de Styles · Dans le détail', t: T('La 3D et les cotes', '3D and dimensions'), d: T('La chaise à faire pivoter, et toutes les mesures avant de commander.', 'The chair to spin around, and every measurement before ordering.') },
+          { img: 'fiche-produit/vues/fabrique-de-styles-tryon.webp', size: 'half', url: 'Fabrique de Styles · Voyez-la chez vous', t: T('Chez vous', 'At home'), d: T('Une photo de sa salle à manger : l’iA déco de Rhinov y installe la chaise.', 'A photo of your dining room: Rhinov’s AI decorator puts the chair in it.') },
+          { img: 'fiche-produit/vues/atmosphera-look.webp', size: 'mid', url: 'Atmosphera · Shop the look', t: T('Le look complet', 'The complete look'), d: T('Les trois pièces de la photo, on décoche ce qu’on a déjà, le total suit.', 'The three pieces in the photo: untick what you already own, the total follows.') },
+        ],
+      },
+      {
+        type: 'showcase', row: true,
+        title: T('Au téléphone', 'On the phone'),
+        items: [
+          { img: 'fiche-produit/mobile/fabrique-de-styles-hero.webp', size: 'phone', t: T('Copenhague', 'Copenhague'), d: T('La chaise en grand, les coloris juste dessous.', 'The chair, large, the colours right below.') },
+          { img: 'fiche-produit/mobile/fabrique-de-styles-details.webp', size: 'phone', t: T('La 3D', '3D'), d: T('On la fait tourner du doigt, les cotes à un onglet.', 'Spin it with a finger, the dimensions one tab away.') },
+          { img: 'fiche-produit/mobile/fabrique-de-styles-tryon.webp', size: 'phone', t: T('Chez vous', 'At home'), d: T('La photo de sa pièce, la chaise posée dedans.', 'A photo of your room, the chair placed in it.') },
+          { img: 'fiche-produit/mobile/atmosphera-hero.webp', size: 'phone', t: T('Muzi', 'Muzi'), d: T('Vidéo, 360° et essai chez soi, dès la première image.', 'Video, 360° and try-at-home, from the first image.') },
+          { img: 'fiche-produit/mobile/atmosphera-look.webp', size: 'phone', t: T('Le look', 'The look'), d: T('Le coin cocooning entier, pièce par pièce.', 'The whole cosy corner, piece by piece.') },
+        ],
       },
     ],
   },
@@ -413,7 +474,7 @@ export const PROJECTS = [
     fonts: ['DM+Sans:wght@400;600', 'Bodoni+Moda:ital,wght@1,500'],
     type: T('Prototypes · e-commerce', 'Prototypes · e-commerce'),
     role: T('Concept, design & prototype codé', 'Concept, design & coded prototype'),
-    tagline: T("Trois façons de tomber amoureux d'un meuble, avant le panier.", 'Three ways to fall for a piece of furniture, before the basket.'),
+    tagline: T('Trois prototypes pour sortir du catalogue en grille.', 'Three prototypes to get away from the grid catalogue.'),
     context: T(
       "Une initiative perso pour sortir du catalogue en grille. Trois parcours pensés en UX, maquettés dans Figma puis codés : Pièce Rare, une expérience multimarque aux couleurs de Rhinov, fait collectionner les meubles comme des cartes ; la Visite et 24 h à la maison font acheter Maisons du Monde en visitant une maison ou en vivant une journée.",
       "A personal initiative to break out of the grid catalogue. Three journeys thought through as UX, designed in Figma, then coded: Pièce Rare, a multi-brand experience in Rhinov's colours, turns furniture into collectible cards; the Tour and 24 hours at home sell Maisons du Monde by walking through a house or living through a day.",
@@ -422,25 +483,25 @@ export const PROJECTS = [
       {
         // Les trois prototypes en vrai (assets/mdm-labo/live), un onglet chacun.
         type: 'live',
-        title: T('Trois prototypes, en vrai', 'Three prototypes, live'), titleStill: T('Trois prototypes', 'Three prototypes'),
+        title: T('Les trois prototypes codés', 'The three coded prototypes'),
         items: [
           {
-            src: 'mdm-labo/live/24h/index.html', poster: 'mdm-labo/posters/24h.webp', stills: [1, 2, 3, 4, 5].map((k) => `mdm-labo/stills/24h-${k}.webp`), url: T('Catalogue · 24 h à la maison', 'Catalogue · 24 hours at home'), label: T('24 h à la maison', '24 hours at home'), sum: T('Une pièce, une journée : chaque heure éclaire d’autres meubles.', 'One room, one day: every hour lights other pieces.'),
-            hint: T("Scrolle dans le cadre : l'heure tourne, la lumière suit.", 'Scroll inside the frame: the hours turn, the light follows.'),
+            src: 'mdm-labo/live/24h/index.html', poster: 'mdm-labo/posters/24h.webp', stills: [1, 2, 3, 4, 5].map((k) => `mdm-labo/stills/24h-${k}.webp`), url: T('Catalogue · 24 h à la maison', 'Catalogue · 24 hours at home'), label: T('24 h à la maison', '24 hours at home'), sum: T("La même pièce d'heure en heure, la lumière passe d'un meuble à l'autre.", 'The same room hour by hour, the light moving from piece to piece.'),
+            hint: T('Scrolle dans le cadre pour faire passer les heures.', 'Scroll inside the frame to move through the day.'),
           },
           {
-            src: 'mdm-labo/live/visite/index.html', poster: 'mdm-labo/posters/visite.webp', stills: [1, 2, 3, 4, 5].map((k) => `mdm-labo/stills/visite-${k}.webp`), url: T('Catalogue · la visite', 'Catalogue · the tour'), label: T('La visite', 'The tour'), sum: T('La maison pièce par pièce : on achète ce qu’on voit.', 'The house room by room: buy what you see.'), mobile: false,
+            src: 'mdm-labo/live/visite/index.html', poster: 'mdm-labo/posters/visite.webp', stills: [1, 2, 3, 4, 5].map((k) => `mdm-labo/stills/visite-${k}.webp`), url: T('Catalogue · la visite', 'Catalogue · the tour'), label: T('La visite', 'The tour'), sum: T("On visite la maison pièce par pièce et on achète ce qu'on y voit.", 'Walk through the house room by room and buy what you see.'), mobile: false,
             hint: T('Entre par la porte ou par une fenêtre, puis passe de pièce en pièce.', 'Come in through the door or a window, then go from room to room.'),
           },
           {
-            src: 'mdm-labo/live/piece-rare/index.html', poster: 'mdm-labo/posters/piece-rare.webp', stills: [1, 2, 3, 4, 5].map((k) => `mdm-labo/stills/piece-rare-${k}.webp`), url: T('Pièce Rare', 'Pièce Rare'), label: T('Pièce Rare', 'Pièce Rare'), sum: T('Les meubles en cartes à collectionner, et ta pièce en 3D.', 'Furniture as collectible cards, and your room in 3D.'),
-            hint: T('Ouvre un booster, garde tes cartes, pose tes meubles dans ta pièce en 3D.', 'Open a pack, keep your cards, place your furniture in your 3D room.'),
+            src: 'mdm-labo/live/piece-rare/index.html', poster: 'mdm-labo/posters/piece-rare.webp', stills: [1, 2, 3, 4, 5].map((k) => `mdm-labo/stills/piece-rare-${k}.webp`), url: T('Pièce Rare', 'Pièce Rare'), label: T('Pièce Rare', 'Pièce Rare'), sum: T('Les meubles en cartes à collectionner, à poser dans une pièce en 3D.', 'Furniture as collectible cards, to place in a 3D room.'),
+            hint: T('Ouvre un booster, puis pose tes meubles dans ta pièce en 3D.', 'Open a pack, then place your furniture in your 3D room.'),
           },
         ],
       },
       {
         type: 'showcase',
-        title: T('Deux images, une journée', 'Two images, one day'),
+        title: T('Le jour et la nuit', 'Day and night'),
         items: [
           { img: 'mdm-labo/live/24h/img/jour.webp', size: 'half', url: '24 h à la maison · 7 h', t: T('Le jour', 'Day'), d: T('Une seule pièce, quatre coins de vie, les vrais meubles du catalogue.', 'One room, four living corners, the real pieces from the catalogue.') },
           { img: 'mdm-labo/live/24h/img/nuit.webp', size: 'half', url: '24 h à la maison · 23 h', t: T('La nuit', 'Night'), d: T('Entre les deux, les heures, le soleil et les faisceaux sont calculés dans le code.', 'In between, the hours, the sun and the light beams are computed in code.') },
@@ -463,13 +524,96 @@ export const PROJECTS = [
         // Les meubles 3D de Pièce Rare (ceux qu'on pose dans « Ma pièce »), un par rareté, animés par feature3d.js ;
         // l'affiche le temps du chargement = le détourage de la carte.
         type: 'features',
-        title: T('La collection, en 3D', 'The collection, in 3D'), titleStill: T('La collection', 'The collection'), flatOnTouch: true,
+        title: T('La collection en 3D', 'The collection in 3D'), titleStill: T('La collection', 'The collection'), flatOnTouch: true,
         items: [
           { img: 'mdm-labo/live/piece-rare/cut/mdm-223563.webp', model: 'mdm-labo/live/piece-rare/models/mdm-223563.glb', fit: 'contain', pos: 'center', t: T('Lin lavé', 'Lin lavé'), d: T('Commune · Maisons du Monde. Le coussin en lin.', 'Common · Maisons du Monde. The linen cushion.') },
           { img: 'mdm-labo/live/piece-rare/cut/mdm-214553.webp', model: 'mdm-labo/live/piece-rare/models/mdm-214553.glb', fit: 'contain', pos: 'center', t: T('Kalinda', 'Kalinda'), d: T('Rare · Maisons du Monde. Le tapis rond motif jungle.', 'Rare · Maisons du Monde. The round jungle print rug.') },
           { img: 'mdm-labo/live/piece-rare/cut/fermliving-podo.webp', model: 'mdm-labo/live/piece-rare/models/fermliving-podo.glb', fit: 'contain', pos: 'center', t: T('Podo', 'Podo'), d: T('Rare · Ferm Living. Le tabouret sculptural.', 'Rare · Ferm Living. The sculptural stool.') },
           { img: 'mdm-labo/live/piece-rare/cut/sklum-canape-coco.webp', model: 'mdm-labo/live/piece-rare/models/sklum-canape-coco.glb', fit: 'contain', pos: 'center', t: T('Coco', 'Coco'), d: T('Épique · Sklum. Le canapé en chenille épaisse.', 'Epic · Sklum. The thick chenille sofa.') },
           { img: 'mdm-labo/live/piece-rare/cut/design-tulip.webp', model: 'mdm-labo/live/piece-rare/models/design-tulip.glb', fit: 'contain', pos: 'center', t: T('Table Saarinen', 'Saarinen table'), d: T('Légendaire · Knoll. Une icône du design, la rareté la plus haute.', 'Legendary · Knoll. A design icon, the highest rarity.') },
+        ],
+      },
+    ],
+  },
+  {
+    // Lilo (07/12) : proto Rhinov Studio pour Maisons du Monde, une landing produit en images 3D pré-rendues (Cycles) lues au
+    // scroll. Source : sources/raw/vibecoded/Lilo ; copie allégée et captures par scripts/make-protos-rhinov.mjs.
+    // Prix, matières et coloris = ceux du prototype (fiches maisonsdumonde.com).
+    id: 'lilo',
+    card: 'lilo/card.webp', // le héro du prototype : le canapé dans les nuages (scripts/make-cards.mjs)
+    name: 'Lilo',
+    year: '2026',
+    theme: 'light',
+    colors: { bg: '#F3F1EE', fg: '#1D1D1F', accent: '#4E6F96', line: 'rgba(29,29,31,.12)', tile: '#FFFFFF' },
+    logo: { src: 'lilo/logo.svg', introScale: 0.7 },
+    shot: 'lilo/film/01.webp',
+    fonts: ['Inter+Tight:wght@400;600'],
+    type: T('Landing produit · 3D', 'Product landing · 3D'),
+    role: T('Concept, design & prototype codé', 'Concept, design & coded prototype'),
+    tagline: T('La page du canapé Lilo, en images 3D qui défilent au scroll.', 'The Lilo sofa page, in 3D frames that play as you scroll.'),
+    context: T(
+      "Une proposition Rhinov Studio pour Maisons du Monde : montrer ce qu'une marque peut faire de ses produits en 3D, sans shooting. La page du canapé Lilo est un seul plan-séquence en images 3D pré-rendues, que le scroll fait avancer : on s'y enfonce, on voit ce qu'il y a dessous, la bouclette, les cotes, le pouf, le tour complet, puis le salon, dans les huit coloris.",
+      "A Rhinov Studio proposal for Maisons du Monde: showing what a brand can do with its products in 3D, without a photo shoot. The Lilo sofa page is a single continuous shot in pre-rendered 3D frames, driven by the scroll: you sink into it, see what's underneath, the bouclé, the dimensions, the ottoman, a full turn, then the living room, in all eight colours.",
+    ),
+    blocks: [
+      {
+        type: 'live',
+        title: T('La landing codée', 'The coded landing page'),
+        items: [
+          {
+            src: 'lilo/live/index.html', poster: 'lilo/posters/lilo.webp', stills: [1, 2, 3, 4, 5, 6].map((k) => `lilo/stills/lilo-${k}.webp`),
+            url: T('Maisons du Monde · Lilo', 'Maisons du Monde · Lilo'), label: T('Lilo', 'Lilo'),
+            hint: T('Scrolle dans le cadre pour faire avancer le film.', 'Scroll inside the frame to play the film.'),
+          },
+        ],
+      },
+      {
+        type: 'slides',
+        title: T('Les huit chapitres', 'The eight chapters'),
+        items: [
+          { src: 'lilo/film/01.webp', t: T('Le canapé nuage', 'The cloud sofa') },
+          { src: 'lilo/film/02.webp', t: T('On s’y enfonce', 'You sink into it') },
+          { src: 'lilo/film/03.webp', t: T('Tout le confort est dessous', 'All the comfort is underneath') },
+          { src: 'lilo/film/04.webp', t: T('La bouclette', 'The bouclé') },
+          { src: 'lilo/film/05.webp', t: T('Les cotes', 'The dimensions') },
+          { src: 'lilo/film/06.webp', t: T('Le pouf', 'The ottoman') },
+          { src: 'lilo/film/07.webp', t: T('Le tour complet', 'A full turn') },
+          { src: 'lilo/film/08.webp', t: T('Et chez vous ?', 'And at your place?') },
+        ],
+      },
+      {
+        type: 'showcase', row: true, desk: true, // au téléphone, le bloc live montre déjà ces écrans
+        title: T('Au téléphone', 'On the phone'),
+        items: [
+          { img: 'lilo/mobile/1.webp', size: 'phone', t: T('Le canapé nuage', 'The cloud sofa'), d: T('Le film se recadre en portrait, le canapé reste au centre.', 'The film reframes to portrait, the sofa stays centred.') },
+          { img: 'lilo/mobile/2.webp', size: 'phone', t: T('Dessous', 'Underneath'), d: T('L’éclaté et sa légende, numérotés.', 'The exploded view and its numbered key.') },
+          { img: 'lilo/mobile/3.webp', size: 'phone', t: T('La bouclette', 'The bouclé'), d: T('Au plus près de la matière.', 'As close to the fabric as it gets.') },
+          { img: 'lilo/mobile/4.webp', size: 'phone', t: T('Le pouf', 'The ottoman'), d: T('Collé au canapé, il en fait une méridienne.', 'Pushed against the sofa, it makes a chaise longue.') },
+          { img: 'lilo/mobile/5.webp', size: 'phone', t: T('Et chez vous ?', 'And at your place?'), d: T('Le salon, et les huit coloris sous le pouce.', 'The living room, and all eight colours under your thumb.') },
+        ],
+      },
+      {
+        // Les captures de travail de Johan (sources/raw/vibecoded/Lilo-captures) et le film entier, faits par
+        // scripts/make-protos-rhinov.mjs. Deux grandes tuiles (le film, les matières), puis les coloris et le décor (Johan, 07/12).
+        type: 'features',
+        title: T('L’envers du décor', 'Behind the scenes'),
+        items: [
+          { video: 'lilo/coulisses/film.mp4', videoPhone: 'lilo/coulisses/film-m.mp4', img: 'lilo/coulisses/film.webp', size: 'l', pos: 'center', t: T('Le film entier', 'The whole film'), d: T('Les 896 images rendues, mises bout à bout.', 'All 896 rendered frames, back to back.') },
+          { img: 'lilo/coulisses/matieres.webp', size: 'l', pos: 'center', t: T('Les matières', 'The fabrics'), d: T('Vues de très près, coloris par coloris.', 'Seen up close, colour by colour.') },
+          // Les huit coloris en nuancier (item.swatches), noms et pastilles repris du prototype (SOFAS, lilo.js).
+          {
+            size: 'f', alt: 'Lilo', t: T('Les huit coloris', 'The eight colours'), d: T('Le canapé de face dans chaque coloris, en quatre matières.', 'The sofa from the front in every colour, in four fabrics.'),
+            swatches: [
+              { img: 'lilo/coulisses/coloris/ecru.webp', name: T('Écru', 'Ecru'), hex: '#e1d9d1', mat: T('Bouclette', 'Bouclé') },
+              { img: 'lilo/coulisses/coloris/sable.webp', name: T('Beige sable', 'Sand beige'), hex: '#d2ccc4', mat: T('Tramé', 'Woven') },
+              { img: 'lilo/coulisses/coloris/gris.webp', name: T('Gris clair chiné', 'Light grey marl'), hex: '#babab9', mat: T('Tramé', 'Woven') },
+              { img: 'lilo/coulisses/coloris/bleu.webp', name: T('Bleu nuit', 'Midnight blue'), hex: '#34404f', mat: T('Bouclette', 'Bouclé') },
+              { img: 'lilo/coulisses/coloris/latte.webp', name: T('Beige latte', 'Latte beige'), hex: '#b8a394', mat: T('Velours', 'Velvet') },
+              { img: 'lilo/coulisses/coloris/kaki.webp', name: T('Vert kaki', 'Khaki green'), hex: '#55492b', mat: T('Velours', 'Velvet') },
+              { img: 'lilo/coulisses/coloris/cognac.webp', name: T('Cognac', 'Cognac'), hex: '#683923', mat: T('Velours', 'Velvet') },
+              { img: 'lilo/coulisses/coloris/camel.webp', name: T('Camel', 'Camel'), hex: '#773c18', mat: T('Cuir', 'Leather') },
+            ],
+          },
         ],
       },
     ],
@@ -737,7 +881,7 @@ export const PROJECTS = [
     fonts: ['Anton', 'Archivo:wght@400;600'],
     type: T('Identité de marque', 'Brand identity'),
     role: T('Direction artistique', 'Art direction'),
-    tagline: T('Trois signes, un visage.', 'Three signs, one face.'),
+    tagline: T('Un disquaire, une marque et un DJ, avec la même tête.', 'A record store, a brand and a DJ, all with the same face.'),
     context: T(
       'Un disquaire (Meskal Records), une marque (Chez Mesk) et une scène (DJ Mesk). Une seule direction : même lettrage, même trait, même visage.',
       'A record store (Meskal Records), a brand (Chez Mesk) and a stage (DJ Mesk). One direction: same lettering, same line, same face.',

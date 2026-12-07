@@ -32,7 +32,7 @@ function render() {
   $('#app').innerHTML = `
     <section class="intro" data-theme="${p.theme}">
       <a class="intro-back mono" href="${ROOT}#work" data-page><span aria-hidden="true">←</span> ${t('p.back')}</a>
-      <div class="intro-logo" style="--logo-k:${p.logo.introScale || 1}"><img src="${asset(p.logo.src)}" alt="${p.name}" class="${p.logo.invert ? 'inv' : ''}"></div>
+      ${p.logo.brands ? `<div class="intro-brands">${p.logo.brands.map(([src, alt]) => `<img src="${asset(src)}" alt="${alt}">`).join('<span class="intro-sep" aria-hidden="true"></span>')}</div>` : p.logo.intro === false ? '' : `<div class="intro-logo" style="--logo-k:${p.logo.introScale || 1}"><img src="${asset(p.logo.src)}" alt="${p.name}" class="${p.logo.invert ? 'inv' : ''}"></div>`}
       <h1 class="intro-name">${p.name}</h1>
       <p class="intro-tag">${tx(p.tagline)}</p>
       <dl class="intro-meta mono">
@@ -74,10 +74,11 @@ function motion() {
   });
 }
 
+// $$ : sans logo dans l'intro (p.logo.intro = false), pas d'avertissement de GSAP ; logo.brands = plusieurs logos de marque.
 function intro(delay) {
   if (REDUCE) return;
   gsap.timeline({ delay })
-    .from('.intro-logo img', { scale: 0.82, y: 30, opacity: 0, duration: 1.2, ease: 'expo.out' }, 0)
+    .from($$('.intro-logo img, .intro-brands > *'), { scale: 0.82, y: 30, opacity: 0, duration: 1.2, ease: 'expo.out' }, 0)
     .from(['.intro-name', '.intro-tag', '.intro-meta', '.intro-ctx', '.intro .btn', '.intro-back'], { y: 24, opacity: 0, duration: 0.8, stagger: 0.06, ease: 'power3.out' }, 0.2);
 }
 

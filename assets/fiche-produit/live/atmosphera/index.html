@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="fr">
+<head><!-- live:pause --><script>(()=>{if(window===top)return;
+try{const d=devicePixelRatio;Object.defineProperty(window,'devicePixelRatio',{get:()=>{try{const k=frameElement.getBoundingClientRect().width/innerWidth;return Math.max(1,Math.min(d,k*d))}catch(e){return 1}}})}catch(e){}
+const r=requestAnimationFrame.bind(window),c=cancelAnimationFrame.bind(window),q=new Map();let p=false,n=0;
+window.requestAnimationFrame=f=>{if(!p)return r(f);const id=-(++n);q.set(id,f);return id};
+window.cancelAnimationFrame=id=>id<0?q.delete(id):c(id);
+window.__pause=v=>{if(p===v)return;p=v;if(!v){const fs=[...q.values()];q.clear();fs.forEach(f=>r(f))}
+document.querySelectorAll('video').forEach(m=>{if(v){m.__was=!m.paused;m.pause()}else if(m.__was)m.play().catch(()=>{})})};})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fauteuil XL Muzi · Atmosphera · la fiche produit de demain</title>
+<meta name="description" content="Proposition Rhinov : la fiche produit de demain pour Atmosphera, fauteuil XL Muzi.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%231A1A1A'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-size='15' font-weight='700' fill='%23fff' text-anchor='middle'%3Ea%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css?v=20261203g">
+<style>#avant,#baSwitch{display:none!important}</style></head>
+<body class="shown">
+
+<!-- ============ PRÉPAGE ============ -->
+<section id="avant" class="prepage" aria-label="Atmosphera · Fauteuil XL Muzi">
+  <div class="pp-in">
+    <img class="pp-logo" src="img/logo/atmosphera.svg" alt="Atmosphera, créateur d'intérieur">
+    <i class="pp-rule" aria-hidden="true"></i>
+    <p class="pp-k">Fiche produit</p>
+    <p class="pp-t">Fauteuil XL Muzi</p>
+    <button class="btn btn-cta pp-cta" id="transformBtn" type="button"><span class="cta-l">Découvrir la fiche produit<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+  </div>
+  <p class="pp-credit">Une proposition Rhinov</p>
+</section>
+
+<!-- ============ APRÈS : la refonte ============ -->
+<div id="refonte" class="refonte" aria-hidden="true">
+
+<div class="hellobar"><p><b>10€ offerts</b> tous les 100€ d'achat <span class="d-only">| code : </span><span class="m-only">· </span>XMAS10</p><span class="hb-r d-only">BESOIN D'AIDE ?&nbsp;&nbsp;|&nbsp;&nbsp;FR</span></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <button class="ico-btn m-only" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    <button class="ico-btn m-only" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+    <a class="logo" href="#refonte" aria-label="Atmosphera"><img src="img/logo/atmosphera.svg" alt="Atmosphera, créateur d'intérieur"></a>
+    <label class="search d-only"><input type="search" placeholder="Que recherchez-vous ?"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></label>
+    <nav class="hdr-ico">
+      <button class="hico d-only" type="button"><img src="img/logo/atmo-n-moi-b.svg" alt="" class="atmo"><span>ATMO &amp; MOI</span></button>
+      <button class="hico d-only" type="button"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>NOS DISTRIBUTEURS</span></button>
+      <button class="hico d-only" type="button" id="hdrFav"><svg viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg><span>WISHLIST</span></button>
+      <button class="hico" type="button" aria-label="Mon compte"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="10" r="3.2"/><path d="M6.2 18.6a7 7 0 0 1 11.6 0"/></svg><span class="d-only">MON COMPTE</span></button>
+      <button class="hico cart-btn" type="button" id="cartBtn" aria-label="Panier"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="cart-count" id="cartCount">0</span><span class="d-only">PANIER</span></button>
+    </nav>
+  </div>
+  <nav class="nav d-only"><a class="hot">NOËL</a><a>NEW</a><a>MEUBLES</a><a>TABLES, CHAISES</a><a>FAUTEUILS, CANAPÉS</a><a>REVÊTEMENT</a><a>LUMINAIRES</a><a>LINGE DE MAISON</a><a>DÉCORATION</a><a>ART DE LA TABLE</a><a>ENFANT</a></nav>
+</header>
+
+<main class="pdp" id="pdp">
+<p class="crumb sec">Accueil <i>›</i> Fauteuils, canapés <i>›</i> Fauteuils <i>›</i> Fauteuils design <i>›</i> <b>Fauteuil XL Muzi</b></p>
+
+<!-- ============ HERO ============ -->
+<section class="hero sec" id="hero">
+  <div class="gallery" id="gallery">
+    <div class="g-track" id="gTrack">
+      <figure class="g-tile g-half g-studio" data-light="0"><img class="g-img" id="studio34" src="img/gens/kaki-34.webp" alt="Fauteuil XL Muzi vert kaki de trois quarts, en studio" fetchpriority="high"><span class="badge-new">NEW</span></figure>
+      <figure class="g-tile g-half g-studio" data-light="1"><img class="g-img" id="studioProfil" src="img/gens/kaki-profil.webp" alt="Fauteuil XL Muzi de profil, en studio"></figure>
+      <figure class="g-tile g-wide g-video" id="gVideo"><video id="vid" src="video/muzi-kaki.mp4" poster="video/muzi-kaki-poster.webp" muted loop playsinline preload="metadata"></video><button class="vid-btn" id="vidBtn" type="button" aria-label="Lire la vidéo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button><span class="vid-tag">Vidéo · 0:17</span></figure>
+      <figure class="g-tile g-half" data-light="2"><img class="g-img" src="img/gens/a-vivre.webp" alt="Une femme lovée dans le fauteuil Muzi avec un mug" loading="lazy"></figure>
+      <figure class="g-tile g-half" data-light="3"><img class="g-img" src="img/gens/chambre-blanc.webp" alt="Le fauteuil Muzi blanc dans une chambre lumineuse" loading="lazy"></figure>
+      <figure class="g-tile g-wide" data-light="4"><img class="g-img" src="img/gens/ambiance.webp" alt="Le Muzi et son pouf dans un salon cocooning, lampe papier allumée" loading="lazy"></figure>
+      <figure class="g-tile g-wide g-studio" data-light="5"><img class="g-img" id="galDuo" src="img/gens/duo-kaki.webp" alt="Le fauteuil Muzi et son pouf assorti, en studio" loading="lazy"></figure>
+    </div>
+    <div class="g-ui m-only">
+      <div class="g-chips"><a href="#gVideo" class="chip" data-goto="2"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Vidéo</a><a href="#details" class="chip">360° Vue 3D</a><a href="#tryon" class="chip">Chez moi · iA</a></div>
+      <span class="g-count" id="gCount">1/7</span>
+    </div>
+    <div class="g-prog m-only"><i id="gProg"></i></div>
+    <button class="g-fav m-only" id="gFav" type="button" aria-label="Ajouter à la wishlist"><svg viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></button>
+  </div>
+
+  <aside class="panel" id="panel">
+    <div class="panel-in">
+      <h1 class="p-title" data-rv>Fauteuil XL Muzi</h1>
+      <p class="p-sub" data-rv>Le fauteuil cocon, tout en courbes et tout doux</p>
+      <a class="rating" href="#avis" data-rv><span class="stars" id="pStars" style="--v:4.5"></span><b id="pRate">4,5/5</b><u id="pRateN">2 avis sur le vert kaki</u></a>
+      <div class="price" data-rv><b>179&nbsp;€</b><span>dont 5,42&nbsp;€ d'éco-part</span></div>
+      <p class="p-small pay" data-rv>Payez en 3x avec <b class="alma">alma</b> ou en <span id="ppLine">4 × 44,75 €</span> sans frais avec PayPal <button type="button" class="info" id="payInfo" data-toast="">i</button></p>
+      <hr>
+      <div class="opt" data-rv>
+        <p class="opt-l">Coloris&nbsp;: <b id="colLbl">Vert kaki</b></p>
+        <div class="swatches" id="swatches" role="radiogroup" aria-label="Coloris">
+          <button class="sw" type="button" role="radio" data-c="kaki" aria-checked="true"><span><img src="img/swatch/kaki.webp" alt=""></span><small>Vert kaki</small></button>
+          <button class="sw" type="button" role="radio" data-c="blanc" aria-checked="false"><span><img src="img/swatch/blanc.webp" alt=""></span><small>Blanc</small></button>
+        </div>
+      </div>
+      <hr>
+      <div class="duo" data-rv>
+        <p class="opt-l"><b>Complétez le duo</b></p>
+        <button class="duo-card" id="duoCard" type="button" aria-pressed="false">
+          <span class="cbx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7"/></svg></span>
+          <img id="duoImg" src="img/produits/pouf-kaki-png.webp" alt="">
+          <span class="duo-t"><b id="duoName">Pouf XL Muzi · vert kaki</b><small>78 × 61 cm · ★ 4,9/5 (9 avis)</small></span>
+          <span class="duo-p">+ 49,99&nbsp;€</span>
+        </button>
+      </div>
+      <div class="buy" data-rv>
+        <div class="qty" id="qty"><button type="button" data-q="-1" aria-label="Moins"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><output id="qtyVal">1</output><button type="button" data-q="1" aria-label="Plus"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></button></div>
+        <button class="btn btn-cta" id="ctaMain" type="button"><span class="cta-l"><span>Ajouter au panier</span><span class="cta-tot" id="ctaTot">· 179 €</span></span><span class="cta-ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Ajouté</span></button>
+        <button class="fav d-only" id="favBtn" type="button" aria-label="Ajouter à la wishlist"><svg viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></button>
+      </div>
+      <p class="stock" data-rv><i></i><b>En stock</b>&nbsp;·&nbsp;chez vous du 07 au 09/12&nbsp;·&nbsp;<span class="ok">point relais gratuit</span></p>
+      <button class="ia-row" type="button" data-open-try data-rv>
+        <svg viewBox="0 0 24 24" class="spark"><path d="M10 2.5c.5 3.9 2.6 6 6.5 6.5-3.9.5-6 2.6-6.5 6.5-.5-3.9-2.6-6-6.5-6.5 3.9-.5 6-2.6 6.5-6.5z"/><path d="M18 13.5c.3 2.1 1.4 3.2 3.5 3.5-2.1.3-3.2 1.4-3.5 3.5-.3-2.1-1.4-3.2-3.5-3.5 2.1-.3 3.2-1.4 3.5-3.5z"/></svg>
+        <span><b>Il ira dans mon salon&nbsp;?</b><small>Posez-le dans votre pièce avec l'iA déco</small></span><u>Essayer</u>
+      </button>
+      <p class="p-links" data-rv><a href="#livraison">Livraison &amp; retours 30 jours</a><a href="#details">Dimensions</a><button type="button" data-open-chat>Une question&nbsp;? L'iA répond</button></p>
+    </div>
+  </aside>
+</section>
+
+<!-- ============ LIVRAISON & RETOURS (sorti du panneau) ============ -->
+<section class="sec ship-sec" id="livraison">
+  <div class="ship-col" data-rv style="--d:0">
+    <p class="kick">Livraison</p>
+    <h3>Chez vous du 07 au 09/12</h3>
+    <ul class="services">
+      <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><div><b>En point relais</b><span class="ok">Gratuit · du 07 au 09/12</span></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10"/></svg><div><b>À domicile</b><span>À partir de 12,99 € · du 07 au 09/12</span></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9h18M5 9v11h14V9M10 20v-5h4v5"/></svg><div><b>Retrait en magasin partenaire</b><span>Gratuit · <u data-toast="Démo : la carte des magasins partenaires s'ouvrirait ici.">Choisir un magasin</u></span></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6"/></svg><div><b>Livraison à l'étage</b><span>En 10 à 12 jours ouvrés</span></div></li>
+    </ul>
+  </div>
+  <div class="ship-col" data-rv style="--d:1">
+    <p class="kick">Livré compressé</p>
+    <h3>Il arrive dans un petit colis</h3>
+    <p class="ship-p">Sous vide, bien plus simple à monter dans les étages qu'un fauteuil classique. Vérifiez juste que le colis passe vos portes et votre escalier.</p>
+    <p class="ship-p">Comptez <b>72 h en moyenne</b> pour qu'il reprenne sa forme, parfois une petite semaine pour le volume final.</p>
+    <a class="inf-link" href="#inflate"><svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>Le mode d'emploi du gonflage<svg viewBox="0 0 24 24" class="chev"><path d="m9 18 6-6-6-6"/></svg></a>
+  </div>
+  <div class="ship-col" data-rv style="--d:2">
+    <p class="kick">Retours &amp; services</p>
+    <h3>30 jours pour changer d'avis</h3>
+    <ul class="services">
+      <li><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg><div><b>Retour facile</b><span>Sous 30 jours</span></div></li>
+      <li><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Service client</b><span>7j/7 de 8h à 21h</span></div></li>
+      <li><img src="img/logo/atmo-n-moi-b.svg" alt="" class="atmo"><div><b>Atmo &amp; moi</b><span>Votre fidélité récompensée</span></div></li>
+    </ul>
+    <button class="chat-btn" type="button" data-open-chat><svg viewBox="0 0 24 24" class="spark"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Une question&nbsp;? Demandez à l'iA<svg viewBox="0 0 24 24" class="chev"><path d="m9 18 6-6-6-6"/></svg></button>
+  </div>
+</section>
+
+<!-- ============ DANS LE DÉTAIL ============ -->
+<section class="sec details band band-soft" id="details">
+  <div class="viewer" id="viewer" data-rv>
+    <div class="v-tabs" role="tablist"><button type="button" role="tab" class="on" data-vtab="3d">Vue 3D</button><button type="button" role="tab" data-vtab="cotes">Cotes</button></div>
+    <div class="v-stage" id="vStage" tabindex="0" aria-label="Visionneuse 3D : glissez pour faire tourner le fauteuil">
+      <img id="vFrame" src="img/360/f001.webp" alt="Fauteuil XL Muzi en rotation" draggable="false">
+      <svg class="v-orbit" viewBox="0 0 720 745" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="orbFade" x1="0" x2="1"><stop offset="0" stop-color="#1A1A1A" stop-opacity="0"/><stop offset=".22" stop-color="#1A1A1A" stop-opacity=".38"/><stop offset=".78" stop-color="#1A1A1A" stop-opacity=".38"/><stop offset="1" stop-color="#1A1A1A" stop-opacity="0"/></linearGradient></defs><path d="M38 648A332 70 0 0 0 702 648"/></svg>
+      <svg class="v-cotes" viewBox="0 0 720 745" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <image href="img/gens/kaki-profil.webp" x="0" y="-74" width="720" height="894" preserveAspectRatio="xMidYMid slice"/>
+        <g class="dash"><path d="M62 158H22M62 674H22M660 364H700M660 674H700M62 690V722M660 690V722"/></g>
+        <g class="cote"><path d="M30 166V666M23 158H37M23 674H37"/></g>
+        <g class="cote"><path d="M70 712H652M62 705V719M660 705V719"/></g>
+        <g class="cote"><path d="M692 372V666M685 364H699M685 674H699"/></g>
+        <g class="lbl"><rect x="2" y="402" width="56" height="24" rx="12"/><text x="30" y="418.5">75 cm</text></g>
+        <g class="lbl"><rect x="331" y="700" width="60" height="24" rx="12"/><text x="361" y="716.5">110 cm</text></g>
+        <g class="lbl lbl-wide"><rect x="600" y="507" width="98" height="24" rx="12"/><text x="649" y="523.5">Assise 45 cm</text></g>
+      </svg>
+      <div class="v-hint"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg><span class="d-only">360° · Glissez pour le faire tourner</span><span class="m-only">360° · Glissez pour tourner</span></div>
+      <div class="v-recap">119 cm de large · 19,2 kg</div>
+    </div>
+  </div>
+  <div class="specs">
+    <p class="kick" data-rv>Dans le détail</p>
+    <h2 class="h2" data-rv>Toutes ses mesures</h2>
+    <p class="desc" data-rv>Tout en courbes et bien rembourré, le Muzi offre un accueil moelleux, idéal pour se créer un coin cocooning dans un séjour ou un bureau. Sa fausse fourrure côtelée est très agréable au toucher.</p>
+    <dl class="spec" data-rv>
+      <div><dt>Dimensions</dt><dd>l. 119 × P. 110 × H. 75 cm</dd></div>
+      <div><dt>Assise</dt><dd>H. 45 cm · P. 60 cm · L. 48 cm</dd></div>
+      <div><dt>Poids</dt><dd>19,2 kg</dd></div>
+      <div><dt>Revêtement</dt><dd>Fausse fourrure côtelée, polyester, 470&nbsp;g/m²</dd></div>
+      <div><dt>Charge maximale</dt><dd>110 kg</dd></div>
+      <div class="more-spec"><dt>Garnissage</dt><dd>Mousse polyuréthane 28 kg/m³</dd></div>
+      <div class="more-spec"><dt>Confort</dt><dd>Moelleux, assise et dossier</dd></div>
+      <div class="more-spec"><dt>Résistance</dt><dd>30 000 à 50 000 tours · boulochage 4</dd></div>
+      <div class="more-spec"><dt>Entretien</dt><dd>Chiffon doux, éponge humide et savon</dd></div>
+      <div class="more-spec"><dt>Livraison</dt><dd>Compressé sous vide · usage intérieur</dd></div>
+    </dl>
+    <button class="spec-more" id="specMore" type="button">TOUTE LA FICHE TECHNIQUE (10) <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+    <div class="gls-card" data-rv><span class="gls-bar big"><i></i><i></i><i class="on"></i><i></i><i></i></span><div><b>The Good Living Score · Impact modéré</b><span>L'indice éco-socio-conception d'Atmosphera</span></div></div>
+    <p class="dl" data-rv><u data-toast="Démo : la notice de montage PDF d'Atmosphera se téléchargerait ici.">↓&nbsp; Notice de montage</u><u data-toast="Démo : la notice normative PDF se téléchargerait ici.">↓&nbsp; Notice normative</u><span class="ref" id="ref">Réf : 207360D</span></p>
+  </div>
+</section>
+
+<!-- ============ POURQUOI ON L'AIME ============ -->
+<section class="sec why" id="why">
+  <div class="sec-head center"><p class="kick" data-rv>Le fauteuil XL Muzi</p><h2 class="h2" data-rv>Pourquoi on l’aime</h2></div>
+  <div class="why-row rail-m">
+    <article class="why-card" data-rv style="--d:0"><div class="why-img"><img src="img/gens/a-vivre.webp" alt="" loading="lazy"></div><span class="num">01</span><h3>On s'y enfonce</h3><p>Une assise de 60 cm de profondeur, un dossier et des accoudoirs tout moelleux&nbsp;: il vous enveloppe comme un gros coussin.</p></article>
+    <article class="why-card off" data-rv style="--d:1"><div class="why-img"><img src="img/gens/macro-cotes.webp" alt="" loading="lazy"></div><span class="num">02</span><h3>Une matière qu'on a envie de toucher</h3><p>De grosses côtes toutes douces qui accrochent la lumière et donnent tout de suite un air cosy à la pièce.</p></article>
+    <article class="why-card" data-rv style="--d:2"><div class="why-img"><img src="img/gens/livre-compresse.webp" alt="" loading="lazy"></div><span class="num">03</span><h3>Il voyage en petit colis</h3><p>Livré compressé dans un colis compact, bien plus simple à monter dans les étages qu’un fauteuil classique. Il reprend son volume chez vous.</p></article>
+  </div>
+</section>
+
+<!-- ============ GONFLAGE ============ -->
+<section class="sec inflate band band-soft" id="inflate">
+  <div class="inf-txt">
+    <p class="kick" data-rv>Livré compressé</p>
+    <h2 class="h2" data-rv>Laissez-lui le temps<br class="d-only"> de gonfler</h2>
+    <p class="intro" data-rv>Il voyage sous vide dans un petit colis, alors il lui faut un peu de temps pour retrouver toutes ses rondeurs. Voilà à quoi vous attendre.</p>
+  </div>
+  <div class="inf-steps" data-rv>
+    <ol class="tl" id="tl">
+      <li><i></i><b>Jour J</b><p>Posez le colis à plat dans la pièce où il va vivre et coupez le film aux ciseaux, jamais au cutter.</p></li>
+      <li><i></i><b>72 h</b><p>En moyenne, il a repris sa forme. On peut déjà s'y lover.</p></li>
+      <li><i class="hollow"></i><b>Et parfois +</b><p>Certains prennent un peu plus de temps pour le volume final. Nos clients parlent d'une petite semaine.</p></li>
+    </ol>
+    <p class="tip"><svg viewBox="0 0 24 24" class="spark"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Le conseil Atmosphera&nbsp;: asseyez-vous dedans et tapotez-le, ça l'aide à reprendre sa forme.</p>
+  </div>
+</section>
+
+<!-- ============ ESSAI iA ============ -->
+<section class="sec tryon band band-sand" id="tryon">
+  <div class="ba" id="baMain" data-rv>
+    <img class="ba-after" id="baMainAfter" src="img/gens/apres.webp" alt="Le même salon avec le Muzi et son pouf assorti" loading="lazy" draggable="false">
+    <div class="ba-before"><img src="img/gens/avant.webp" alt="Le salon avant, avec un vieux fauteuil gris" loading="lazy" draggable="false"></div>
+    <span class="ba-tag l">AVANT</span><span class="ba-tag r">APRÈS</span>
+    <div class="ba-line"><button class="ba-knob" type="button" role="slider" aria-label="Comparer avant et après" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 24 24"><path d="m10 17-5-5 5-5M14 7l5 5-5 5"/></svg></button></div>
+  </div>
+  <div class="try-txt">
+    <p class="kick" data-rv>L’iA déco · par Rhinov</p>
+    <h2 class="h2" data-rv>Voyez-le <br class="d-only">chez vous</h2>
+    <p class="intro" data-rv>Prenez votre salon en photo&nbsp;: l’iA y installe le Muzi, avec vos meubles et votre lumière. De quoi vous projeter avant de commander.</p>
+    <ol class="steps" data-rv><li><i>1</i>Prenez votre pièce en photo</li><li><i>2</i>L’iA y pose le Muzi, avec vos meubles</li><li><i>3</i>Vous voyez s’il vous plaît, et vous décidez</li></ol>
+    <button class="btn btn-cta btn-try" type="button" data-open-try data-rv><svg viewBox="0 0 24 24" class="spark-w"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Essayer chez moi</button>
+    <p class="powered" data-rv>Propulsé par Rhinov</p>
+  </div>
+</section>
+
+<!-- ============ SHOP THE LOOK ============ -->
+<section class="sec look" id="look">
+  <div class="sec-head center"><p class="kick" data-rv>Shop the look</p><h2 class="h2" data-rv>Le coin cocooning, en entier</h2></div>
+  <div class="look-in">
+    <div class="look-img" data-rv>
+      <img src="img/gens/look-kaki.webp" alt="Le fauteuil Muzi kaki, son pouf et le tapis Nyero dans un salon" loading="lazy">
+      <button class="spot" type="button" style="--x:70.4%;--y:27.4%" data-spot="0" aria-label="Fauteuil XL Muzi"><span>1</span><em class="spot-tip"><img src="img/gens/kaki-34.webp" alt=""><b>Fauteuil XL Muzi<small>179 €</small></b></em></button>
+      <button class="spot" type="button" style="--x:48.2%;--y:71.8%" data-spot="1" aria-label="Pouf XL Muzi"><span>2</span><em class="spot-tip"><img src="img/produits/pouf-kaki.webp" alt=""><b>Pouf XL Muzi<small>49,99 €</small></b></em></button>
+      <button class="spot" type="button" style="--x:89.5%;--y:64.1%" data-spot="2" aria-label="Tapis Nyero"><span>3</span><em class="spot-tip"><img src="img/produits/tapis-nyero.webp" alt=""><b>Tapis Nyero<small>89,99 €</small></b></em></button>
+    </div>
+    <div class="look-list" data-rv>
+      <p class="intro">Les 3 pièces de la photo, réunies ici. Décochez ce que vous avez déjà, le total suit.</p>
+      <ul id="lookList"></ul>
+      <div class="look-tot"><div><b>Le look complet</b><small id="lookN">3 pièces · livraison offerte en point relais</small></div><strong id="lookTot">318,98 €</strong></div>
+      <button class="btn btn-cta" id="lookCta" type="button"><span class="cta-l">Ajouter le look au panier</span><span class="cta-ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Ajouté</span></button>
+      <button class="look-alt" id="lookAlt" type="button"><span class="look-alt-sw"><img src="img/swatch/blanc.webp" alt=""></span>Le duo fauteuil + pouf existe aussi en blanc<svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARROUSELS ============ -->
+<section class="sec rail-sec" id="similar">
+  <div class="sec-head"><div><p class="kick" data-rv>Produits similaires</p><h2 class="h2" data-rv>Dans le même esprit</h2></div><div class="rail-nav d-only"><button type="button" data-rail="-1" aria-label="Précédent" disabled><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" data-rail="1" aria-label="Suivant"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div></div>
+  <div class="rail" data-list="similar"></div><div class="rail-prog"><i></i></div>
+</section>
+<section class="sec rail-sec band band-soft" id="fbt">
+  <div class="sec-head"><div><p class="kick" data-rv>Fréquemment achetés ensemble</p><h2 class="h2" data-rv>Ce qu’on prend avec</h2></div><div class="rail-nav d-only"><button type="button" data-rail="-1" aria-label="Précédent" disabled><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" data-rail="1" aria-label="Suivant"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button></div></div>
+  <div class="rail" data-list="fbt"></div><div class="rail-prog"><i></i></div>
+</section>
+<section class="sec rail-sec gamme" id="gamme">
+  <div class="sec-head"><div><p class="kick" data-rv>Découvrir la gamme</p><h2 class="h2" data-rv>Toute la famille Muzi</h2></div><p class="intro head-r" data-rv>Les mêmes rondeurs, en version enfant, pour le jardin ou pour compléter le salon.</p></div>
+  <div class="rail grid5" data-list="gamme"></div><div class="rail-prog m-only"><i></i></div>
+</section>
+
+<!-- ============ AVIS ============ -->
+<section class="sec reviews" id="avis">
+  <div class="sec-head"><div><p class="kick" data-rv>Avis clients</p><h2 class="h2" data-rv>Ils l’ont chez eux</h2></div><div class="rev-filt d-only" data-rv><button class="on" type="button">Tous coloris</button><button type="button" data-toast="Démo : on filtre sur les 2 avis du coloris vert kaki.">Vert kaki (2)</button><button type="button" data-toast="Démo : on filtre sur les 12 avis du coloris blanc.">Blanc (12)</button></div></div>
+  <div class="rev-body">
+    <div class="rev-sum" data-rv>
+      <div class="rev-note"><b class="countup" data-to="4.2">0,0</b><span>/5</span><div><span class="stars big" style="--v:4.2"></span><small>14 avis vérifiés, tous coloris confondus</small></div></div>
+      <ul class="rev-bars"><li><span>5 ★</span><i style="--w:50%"></i><em>50 %</em></li><li><span>4 ★</span><i style="--w:29%"></i><em>29 %</em></li><li><span>3 ★</span><i style="--w:14%"></i><em>14 %</em></li><li><span>2 ★</span><i style="--w:0%"></i><em>0 %</em></li><li><span>1 ★</span><i style="--w:7%"></i><em>7 %</em></li></ul>
+      <div class="ia-sum"><p class="ia-sum-h"><svg viewBox="0 0 24 24" class="spark"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Ce que les clients en retiennent</p><p>Ils adorent l'effet cocooning, la douceur de la matière et le rapport qualité-prix. Point d'attention&nbsp;: après la livraison sous vide, comptez jusqu'à une semaine pour qu'il retrouve sa forme finale.</p><small>Résumé généré par l'iA à partir des 14 avis</small></div>
+    </div>
+    <div class="rev-list rail-m">
+      <article class="rev" data-rv style="--d:0"><header><b>MARQUES UZAN</b><small>19 nov. 2026</small></header><span class="stars" style="--v:5"></span><p>Vraiment top, il donne un effet cocooning à mon salon. Le temps de «&nbsp;gonflage&nbsp;» est noté 3 jours mais il faut attendre une bonne semaine pour le résultat final.</p><footer><small>Coloris Blanc · acheté le 08/11/2026</small><span class="ok">✓ Avis vérifié par Avis Vérifiés</span></footer></article>
+      <article class="rev" data-rv style="--d:1"><header><b>DURAND</b><small>17 nov. 2026</small></header><span class="stars" style="--v:4"></span><p>Rapport qualité-prix très correct. Il s'est un peu mieux gonflé d'un côté que de l'autre mais ce n'est pas spécialement dérangeant. J'aime beaucoup me mettre dedans avec un plaid pour lire&nbsp;😍</p><footer><small>Coloris Blanc · acheté le 03/11/2026</small><span class="ok">✓ Avis vérifié par Avis Vérifiés</span></footer></article>
+      <article class="rev" data-rv style="--d:2"><header><b>BESSON</b><small>15 nov. 2026</small></header><span class="stars" style="--v:5"></span><p>Super produit.</p><footer><small>Coloris Vert kaki · acheté le 04/11/2026</small><span class="ok">✓ Avis vérifié par Avis Vérifiés</span></footer></article>
+    </div>
+  </div>
+  <div class="rev-actions"><button class="btn btn-ghost" type="button" data-toast="Démo : les 14 avis s'afficheraient ici, filtrables par coloris.">VOIR LES 14 AVIS</button></div>
+</section>
+
+<!-- ============ RÉASSURANCE ============ -->
+<section class="reassure band band-soft">
+  <ul class="sec" data-rv>
+    <li><svg viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2M15 18H9M19 18h2a1 1 0 0 0 1-1v-3.6a1 1 0 0 0-.2-.6l-3.5-4.4A1 1 0 0 0 17.5 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><b>LIVRAISON OFFERTE</b><span>EN POINT RELAIS À PARTIR DE 75€</span></li>
+    <li><img src="img/logo/atmo-n-moi-b.svg" alt="" class="atmo"><b>ATMO &amp; MOI</b><span>FIDÉLITÉ RÉCOMPENSÉE</span></li>
+    <li><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg><b>RÉTRACTATION / RETOUR FACILE</b><span>SOUS 30 JOURS</span></li>
+    <li><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><b>SERVICE CLIENT</b><span>7J/7 DE 8H À 21H</span></li>
+  </ul>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="ftr" id="ftr">
+  <div class="sec ftr-nl"><p>Inscrivez-vous à la newsletter</p><form onsubmit="return false"><input type="email" placeholder="Votre adresse e-mail" aria-label="Votre adresse e-mail"><button type="button" data-toast="Démo : inscription à la newsletter Atmosphera.">JE M'INSCRIS</button></form></div>
+  <div class="sec ftr-cols">
+    <div class="ftr-col"><button type="button" class="ftr-h">L'univers Atmosphera<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><ul><li>Qui sommes-nous ?</li><li>Notre bureau de style</li><li>The Good Living Project</li><li>Nos distributeurs</li><li>Atmo &amp; moi</li></ul></div>
+    <div class="ftr-col"><button type="button" class="ftr-h">Besoin d'aide ?<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><ul><li>Suivre ma commande</li><li>Livraison</li><li>Retours &amp; remboursements</li><li>FAQ</li><li>Nous contacter</li></ul></div>
+    <div class="ftr-col"><button type="button" class="ftr-h">Infos pratiques<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><ul><li>Je suis un professionnel</li><li>Mentions légales</li><li>CGV</li><li>Protection des données</li><li>Plan du site</li></ul></div>
+    <div class="ftr-col"><button type="button" class="ftr-h">Explorer par pièces<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><ul><li>Salon</li><li>Salle à manger</li><li>Chambre</li><li>Bureau</li><li>Chambre d'enfant</li></ul></div>
+    <div class="ftr-brand"><img src="img/logo/atmosphera.svg" alt="Atmosphera"><div class="av-badge"><b>4,6/5</b><span>24 550 avis clients</span><small>Avis Vérifiés</small></div></div>
+  </div>
+  <div class="ftr-bot"><p>Mentions légales <i>·</i> CGV <i>·</i> CGU <i>·</i> Protection des données <i>·</i> Préférences cookies <i>·</i> Plan du site</p><p>© 2026 Atmosphera Créateur d'intérieur <i>·</i> <span class="credit">Concept de fiche produit proposé par Rhinov</span></p></div>
+</footer>
+</main>
+
+<!-- Barre d'achat au scroll -->
+<div class="stickybar" id="stickybar" aria-hidden="true">
+  <div class="sb-in">
+    <img id="sbThumb" src="img/gens/kaki-34.webp" alt="">
+    <div class="sb-name"><b>Fauteuil XL Muzi</b><span class="sb-col"><button type="button" class="sb-sw on" data-c="kaki" aria-label="Vert kaki"><img src="img/swatch/kaki.webp" alt=""></button><button type="button" class="sb-sw" data-c="blanc" aria-label="Blanc"><img src="img/swatch/blanc.webp" alt=""></button><span id="sbCol">Vert kaki</span></span></div>
+    <p class="sb-stock d-only"><i></i><b>En stock</b>&nbsp;· livré du 07 au 09/12</p>
+    <button class="sb-duo d-only" id="sbDuo" type="button" aria-pressed="false"><span class="cbx"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7"/></svg></span><img id="sbDuoImg" src="img/produits/pouf-kaki-png.webp" alt=""><span><b>+ Pouf XL Muzi</b><small>49,99 €</small></span></button>
+    <p class="sb-price d-only"><b id="sbPrice">179 €</b><small id="sbPriceS">dont 5,42 € d'éco-part</small></p>
+    <p class="sb-m m-only"><b id="sbPriceM">179 €</b><i></i>En stock · 07 au 09/12<button type="button" id="sbDuoM" class="sb-duo-m" aria-pressed="false"><span class="cbx"><svg viewBox="0 0 24 24"><path d="M5 12.5 9.5 17 19 7"/></svg></span>+ Pouf 49,99 €</button></p>
+    <div class="sb-buy"><div class="qty sm" id="sbQty"><button type="button" data-q="-1" aria-label="Moins"><svg viewBox="0 0 24 24"><path d="M6 12h12"/></svg></button><output id="sbQtyVal">1</output><button type="button" data-q="1" aria-label="Plus"><svg viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></button></div>
+    <button class="btn btn-cta" id="sbCta" type="button"><span class="cta-l"><span>Ajouter au panier</span><span class="cta-tot" id="sbTot">· 179 €</span></span><span class="cta-ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Ajouté</span></button></div>
+  </div>
+</div>
+
+</div><!-- /refonte -->
+
+<!-- Mini-panier -->
+<div class="drawer" id="cartDrawer" aria-hidden="true">
+  <div class="dr-back" data-close></div>
+  <aside class="dr-panel" role="dialog" aria-label="Votre panier">
+    <header class="dr-h"><b>Votre panier</b><button class="ico-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></header>
+    <div class="dr-ok" id="cartOk"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span id="cartOkTxt">Ajouté à votre panier</span></div>
+    <div class="free-ship" id="freeShip"><p id="freeTxt"></p><div><i id="freeBar"></i></div></div>
+    <ul class="cart-items" id="cartItems"></ul>
+    <div class="cart-up"><p class="kick">Pour aller avec</p><ul id="cartUp"></ul></div>
+    <footer class="dr-f"><div class="cart-tot"><span>Sous-total</span><b id="cartTotal">0,00 €</b></div><p class="p-small">Livraison offerte en point relais dès 75 € · paiement en 3x avec Alma</p><button class="btn btn-cta" type="button" data-toast="Démo : on arrive ici sur le tunnel de commande Atmosphera.">COMMANDER</button><button class="btn btn-ghost" type="button" data-close>CONTINUER MES ACHATS</button></footer>
+  </aside>
+</div>
+
+<!-- Chat iA -->
+<div class="drawer chat" id="chatDrawer" aria-hidden="true">
+  <div class="dr-back" data-close></div>
+  <aside class="dr-panel" role="dialog" aria-label="iA déco">
+    <header class="dr-h"><div class="chat-id"><span class="chat-av"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span><div><b>iA déco</b><small>Atmosphera · propulsé par Rhinov</small></div></div><button class="ico-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></header>
+    <div class="chat-log" id="chatLog"></div>
+    <div class="chat-sugg" id="chatSugg"></div>
+    <form class="chat-in" id="chatForm"><input id="chatInput" type="text" placeholder="Posez votre question…" autocomplete="off"><button type="submit" aria-label="Envoyer"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+  </aside>
+</div>
+
+<!-- Essai iA -->
+<div class="modal" id="tryModal" aria-hidden="true">
+  <div class="dr-back" data-close></div>
+  <div class="modal-card" role="dialog" aria-label="Essai iA : voyez-le chez vous">
+    <header class="mo-h"><div class="mo-steps" id="moSteps"><i class="on"></i><i></i><i></i></div><button class="ico-btn" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button></header>
+    <div class="mo-body">
+      <section class="mo-step on" data-step="1">
+        <p class="kick">Essai iA · étape 1</p><h3 class="h3">Votre pièce</h3>
+        <label class="drop"><input type="file" accept="image/*" capture="environment" id="tryFile"><svg viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/></svg><b>Prendre ou choisir une photo</b><small>Votre salon, tel qu'il est</small></label>
+        <button class="sample" type="button" id="trySample"><img src="img/gens/avant.webp" alt=""><span><b>Essayer avec une pièce d'exemple</b><small>Pour la démonstration</small></span><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+      </section>
+      <section class="mo-step" data-step="2">
+        <p class="kick">Essai iA · étape 2</p><h3 class="h3">Votre Muzi</h3>
+        <div class="mo-room"><img src="img/gens/avant.webp" alt=""></div>
+        <p class="opt-l">Coloris&nbsp;: <b id="tryCol">Vert kaki</b></p>
+        <div class="try-sw" id="trySw"><button type="button" class="sb-sw on" data-c="kaki" aria-label="Vert kaki"><img src="img/swatch/kaki.webp" alt=""></button><button type="button" class="sb-sw" data-c="blanc" aria-label="Blanc"><img src="img/swatch/blanc.webp" alt=""></button></div>
+        <p class="p-small try-note">L'iA pose le fauteuil et son pouf assorti, vous choisissez ensuite ce que vous ajoutez au panier.</p>
+        <button class="btn btn-cta" type="button" id="tryGo"><svg viewBox="0 0 24 24" class="spark-w"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Lancer le rendu</button>
+      </section>
+      <section class="mo-step" data-step="3">
+        <div class="scan"><img src="img/gens/avant.webp" alt=""><div class="scan-grid"></div><div class="scan-bar"></div></div>
+        <p class="scan-t" id="scanT">On mesure la pièce…</p>
+        <div class="scan-prog"><i id="scanProg"></i></div>
+      </section>
+      <section class="mo-step" data-step="4">
+        <p class="kick">Votre rendu</p><h3 class="h3">Le Muzi et son pouf, chez vous</h3>
+        <div class="ba ba-modal" id="baModal">
+          <img class="ba-after" id="baModalAfter" src="img/gens/apres.webp" alt="" draggable="false">
+          <div class="ba-before"><img src="img/gens/avant.webp" alt="" draggable="false"></div>
+          <span class="ba-tag l">AVANT</span><span class="ba-tag r">APRÈS</span>
+          <div class="ba-line"><button class="ba-knob" type="button" role="slider" aria-label="Comparer"><svg viewBox="0 0 24 24"><path d="m10 17-5-5 5-5M14 7l5 5-5 5"/></svg></button></div>
+        </div>
+        <div class="mo-buy"><button class="btn btn-cta" type="button" id="tryAddDuo">Ajouter le duo · 228,99&nbsp;€</button><button class="btn btn-ghost" type="button" id="tryAddOne">Le fauteuil seul · 179&nbsp;€</button></div>
+        <div class="mo-row"><button class="btn btn-ghost" type="button" data-toast="Lien du rendu copié, prêt à partager.">Partager le rendu</button><button class="btn btn-ghost" type="button" id="tryAgain">Refaire</button></div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<!-- Visionneuse plein écran -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="ico-btn lb-x" data-close aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="lb-nav prev" aria-label="Précédente"><svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav next" aria-label="Suivante"><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></button>
+  <p class="lb-c" id="lbC"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js?v=20261203g"></script>
+</body>
+</html>

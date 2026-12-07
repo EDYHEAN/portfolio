@@ -20,6 +20,11 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
 .intro-back { position: absolute; top: clamp(100px, 13vh, 124px); left: var(--gutter); text-decoration: none; opacity: 0.75; }
 .intro-back:hover { opacity: 1; }
 .intro-logo { position: relative; width: calc(min(520px, 68vw) * var(--logo-k, 1)); height: calc(min(32vh, 300px) * var(--logo-k, 1)); }
+/* Plusieurs marques (La fiche produit de demain) : les logos côte à côte, à la même hauteur, séparés d'un filet. */
+.intro-brands { display: flex; align-items: center; justify-content: center; gap: clamp(22px, 3vw, 44px); }
+.intro-brands img { display: block; height: clamp(40px, 6.5vh, 64px); width: auto; }
+.intro-sep { width: 1px; height: clamp(36px, 6vh, 56px); background: currentColor; opacity: 0.25; }
+@media (max-width: 860px) { .intro-brands img { height: 34px; } .intro-sep { height: 30px; } }
 .intro-name { margin: 4vh 0 0; font-weight: 800; font-size: clamp(40px, 5vw, 84px); line-height: 0.95; letter-spacing: -0.045em; }
 .intro-tag { margin: 12px 0 0; font-size: clamp(18px, 1.5vw, 24px); opacity: 0.85; }
 .intro-meta { margin: 28px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 36px; }
@@ -218,6 +223,7 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
 .shw-full { grid-column: 1 / -1; }
 .shw-half { grid-column: span 3; }
 .shw-third { grid-column: span 2; } /* de petits écrans (une app) : trois par ligne */
+.shw-mid { grid-column: 2 / span 4; } /* un écran haut, centré aux deux tiers : en pleine largeur, il était énorme (Johan, 07/12) */
 .shw-third .shw-cap { grid-template-columns: auto minmax(0, 1fr); }
 .shw-third .shw-cap p { grid-column: 1 / -1; }
 /* Live : le cadre bien aéré sur un fond teinté, le mobile qui déborde un peu à droite. */
@@ -451,12 +457,30 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
   .blk .shw-rail .shw-ph { display: block; width: 100%; box-shadow: 0 10px 22px rgba(0, 0, 0, 0.22); }
   .shw-rail .shw-cap { width: 100%; max-width: none; }
 }
+/* Bloc `row` (fiche produit, Lilo ; avis UX, 07/12) : une rangée serrée de quatre au bureau, calée à gauche, la colonne a
+   la largeur du téléphone (centrés dans des colonnes larges, ils faisaient « posés là », avec de grands vides entre eux).
+   Cinq téléphones (--count, posé par blocks.js) remplissent toute la largeur ; trois par ligne sur tablette debout. */
+@media (min-width: 600px) and (min-height: 501px) { /* pas en paysage au téléphone : les légendes se chevauchaient */
+  .blk .shw-rail.is-row {
+    --n: var(--count, 4); --g: clamp(20px, 2.2vw, 32px); --wmax: 30svh;
+    grid-column: 1 / -1; display: grid; justify-content: start; align-items: start;
+    grid-template-columns: repeat(var(--n), min(var(--wmax), calc((100% - (var(--n) - 1) * var(--g)) / var(--n))));
+    gap: clamp(40px, 5vw, 64px) var(--g);
+  }
+  .blk .shw-rail.is-row .shw-phone { grid-column: auto; align-items: stretch; }
+  .blk .shw-rail.is-row .shw-ph { display: block; width: 100%; box-shadow: 0 22px 44px -18px rgba(0, 0, 0, 0.35); }
+  .blk .shw-rail.is-row .shw-cap { max-width: none; margin-top: 18px; }
+  .blk .shw-rail.is-row .shw-cap p { text-wrap: pretty; }
+}
+@media (min-width: 600px) and (max-width: 860px) { .blk .shw-rail.is-row { --g: 18px; } }
+@media (max-width: 599px) { .blk-showcase:has(.shw.is-desk) { display: none; } } /* bloc `desk` : déjà montré par le bloc live au téléphone (Lilo) */
+@media (min-width: 600px) and (max-width: 860px) and (orientation: portrait) { .blk .shw-rail.is-row { --n: 3; --wmax: 27svh; } }
 /* Tablette et paysage : trois par ligne, le téléphone entier à l'écran. */
 @media (min-width: 600px) and (max-width: 860px) {
   .blk .shw { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .blk .shw-phone, .blk .shw-third { grid-column: span 2; }
   .blk .shw-half { grid-column: span 3; }
-  .blk .shw-full { grid-column: 1 / -1; }
+  .blk .shw-full, .blk .shw-mid { grid-column: 1 / -1; }
   .blk .shw-ph { display: block; width: min(100%, calc(84svh * 0.46)); }
 }
 
@@ -522,6 +546,22 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
 .ft-l { grid-column: span 2; grid-row: span 2; }
 .ft-w { grid-column: span 2; }
 .ft-t { grid-row: span 2; }
+/* Toute la largeur, sur deux rangées : pour une image en bandeau qu'on doit lire en entier (les coloris, le décor de
+   Lilo ; Johan, 07/12). Au téléphone, l'image garde ses proportions (item.ar). */
+.ft-f { grid-column: 1 / -1; grid-row: span 2; }
+/* Nuancier (item.swatches, Lilo ; Johan, 07/12) : 4 × 2 au bureau, 2 × 4 au téléphone. La rangée du nuancier prend la
+   hauteur de ses images (rangée `auto` après les deux rangées fixes), pour que chaque canapé soit entier, jamais recadré. */
+@media (min-width: 861px) { .ft-bento:has(.ft-sw) { grid-template-rows: repeat(2, clamp(200px, 27vh, 300px)) auto; } }
+.ft:has(.ft-sw) { grid-row: auto; }
+.ft-img:has(.ft-sw) { flex: none; }
+.ft-sw { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding: 14px 14px 0; }
+.ft-sw-it { margin: 0; min-width: 0; }
+.ft-img .ft-sw-it img { display: block; width: 100%; height: auto; aspect-ratio: 1100 / 460; object-fit: cover; border-radius: 12px; }
+.ft:hover .ft-sw-it img { transform: none; }
+.ft-sw-it figcaption { display: flex; align-items: center; gap: 8px; padding: 10px 4px 4px; font-size: 14px; white-space: nowrap; }
+.ft-sw-it figcaption i { flex: none; width: 12px; height: 12px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12); }
+.ft-sw-it figcaption b { font-weight: 650; overflow: hidden; text-overflow: ellipsis; }
+.ft-sw-it figcaption span { margin-left: auto; font-size: 11px; text-transform: uppercase; opacity: 0.5; }
 .ft-img { position: relative; flex: 1; min-height: 0; overflow: hidden; }
 .ft-img img { transition: opacity 0.5s ease; }
 .ft-img.is-3d img { opacity: 0; } /* le modèle 3D (feature3d.js) prend la place de son affiche */
@@ -534,8 +574,9 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
 .ft-bento:has(.ft-img[data-model]) .ft-txt { padding: 14px 20px 18px; }
 .ft-bento:has(.ft-img[data-model]) .ft-txt p { font-size: 13px; }
 .ft-img[data-model] { min-height: 70px; }
-.ft-img img { width: 100%; height: 100%; transition: transform 0.8s var(--ease-out); }
-.ft:hover .ft-img img { transform: scale(1.03); }
+.ft-img img, .ft-video { width: 100%; height: 100%; transition: transform 0.8s var(--ease-out); }
+.ft-video { display: block; }
+.ft:hover .ft-img img, .ft:hover .ft-video { transform: scale(1.03); }
 .ft-txt { padding: 20px 24px 28px; } /* de l'air sous le texte : il collait au bord bas de la tuile (Johan, 06/11) */
 .ft-txt h3 { margin: 0; font-size: clamp(17px, 1.3vw, 21px); font-weight: 750; letter-spacing: -0.015em; }
 .ft-txt p { margin: 3px 0 0; font-size: 14px; line-height: 1.4; opacity: 0.72; }
@@ -547,8 +588,15 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
   .blk-features .ft-img { flex: none; aspect-ratio: 1; }
   .blk-features .ft-l .ft-img { aspect-ratio: 4 / 3; }
   .blk-features .ft-w .ft-img { aspect-ratio: 16 / 9; }
+  .blk-features .ft-f { grid-row: auto; }
+  .blk-features .ft-f .ft-img { aspect-ratio: var(--ar, 16 / 9); }
+  .blk-features .ft-img:has(.ft-sw) { aspect-ratio: auto; }
+  .blk-features .ft-img .ft-sw-it img { position: static; }
+  .ft-sw { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 10px 10px 0; }
+  .ft-sw-it figcaption { padding-top: 7px; font-size: 13px; }
+  .ft-sw-it figcaption span { display: none; }
   .blk-features .ft-t .ft-img { aspect-ratio: 3 / 4; }
-  .blk-features .ft-img img { position: absolute; inset: 0; }
+  .blk-features .ft-img img, .blk-features .ft-video { position: absolute; inset: 0; }
   .blk-features .ft-txt { padding: 12px 16px 18px; }
   .blk-features .ft-txt h3 { font-size: 17px; }
   /* Les tuiles 3D : un même cadre partout. */
@@ -675,7 +723,7 @@ body[data-page='project'] { background: var(--s-bg); color: var(--s-fg); --line:
   .phone { display: none; }
   .screens { grid-template-columns: minmax(0, 1fr); }
   .shw { grid-template-columns: minmax(0, 1fr); }
-  .shw-half, .shw-third { grid-column: 1 / -1; }
+  .shw-half, .shw-third, .shw-mid { grid-column: 1 / -1; }
   .live { padding: 18px; }
   .live-stage { grid-template-columns: minmax(0, 1fr); justify-items: center; }
   .live-desk { display: none; }

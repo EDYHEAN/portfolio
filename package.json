@@ -16,7 +16,8 @@
     "booster": "node scripts/make-booster.mjs",
     "lockup": "node scripts/make-lockup.mjs",
     "cards": "node scripts/make-cards.mjs",
-    "labo": "node scripts/make-mdm-labo.mjs"
+    "labo": "node scripts/make-mdm-labo.mjs",
+    "protos": "node scripts/make-protos-rhinov.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
